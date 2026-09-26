@@ -4,6 +4,7 @@ import Footer from "@/components/layout/Footer";
 import WhatsAppChatButton from "@/components/common/WhatsAppChatButton";
 import { SITE } from "@/constants/siteConfig";
 import { DM_Sans, Playfair_Display } from "next/font/google";
+import Script from "next/script";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -19,6 +20,9 @@ const playfairDisplay = Playfair_Display({
 
 export const metadata = {
   metadataBase: new URL(SITE.url),
+  verification: {
+    google: "Lv1BzMN_Ktu7DSy-TPTVT3z-L2y_Djk-wa5sR90j66w",
+  },
   title: {
     default: `${SITE.name} | Luxury Modular Kitchens & Furniture`,
     template: `%s | ${SITE.name}`,
@@ -79,6 +83,18 @@ export default function RootLayout({ children }) {
     <html lang="en" suppressHydrationWarning className={playfairDisplay.className} data-scroll-behavior="smooth">
       <head>
         <meta name="theme-color" content="#f7f5f0" />
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-3DFZ1K222N"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-3DFZ1K222N');
+          `}
+        </Script>
       </head>
       <body suppressHydrationWarning className={dmSans.className}>
         <Navbar />
