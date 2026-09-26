@@ -1,6 +1,7 @@
 import Image from "next/image";
 import SectionHeading from "@/components/common/SectionHeading";
 import Container from "@/components/common/Container";
+import KitchenGuide from "@/components/home/KitchenGuide";
 import img1 from "@/assets/images/layouts/l-shaped/gallery-1.webp";
 import img2 from "@/assets/images/layouts/u-shaped/gallery-1.webp";
 import img3 from "@/assets/images/layouts/parallel/gallery-1.webp";
@@ -41,7 +42,7 @@ const kitchens = [
 
 function KitchenCategories() {
     return (
-        <section className="py-24">
+        <section className="bg-cream py-24 lg:py-32">
             <Container>
                 <SectionHeading
                     tag="Kitchen Collection"
@@ -81,6 +82,7 @@ function KitchenCategories() {
                         </Link>
                     ))}
                 </div>
+                <KitchenGuide />
             </Container>
         </section>
     );

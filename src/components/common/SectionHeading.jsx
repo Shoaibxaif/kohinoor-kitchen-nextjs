@@ -1,4 +1,5 @@
 const SectionHeading = ({
+  id,
   tag,
   title,
   italicWord,
@@ -10,6 +11,7 @@ const SectionHeading = ({
       </p>
 
       <h2
+        id={id}
         className="font-serif text-4xl md:text-5xl leading-tight text-dark"
       >
         {title} <em>{italicWord}</em>

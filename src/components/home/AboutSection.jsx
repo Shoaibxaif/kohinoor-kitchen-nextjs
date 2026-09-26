@@ -4,6 +4,7 @@ import Container from "@/components/common/Container";
 import kitchenImage from "@/assets/images/home/about.webp";
 import Button from "@/components/common/Button";
 import { ROUTES } from "@/constants/routes";
+import { SITE } from "@/constants/siteConfig";
 
 const features = [
     "Premium Hardware & Accessories",
@@ -108,6 +109,13 @@ function AboutSection() {
                             solutions, soft-close hardware, wardrobes, TV units, beds
                             and made-to-measure furniture — planned around your
                             lifestyle, budget and space.
+                        </p>
+
+                        <p className="mt-6 leading-8 text-white/75">
+                            Meet the Kohinoor Kitchens team at {SITE.address.join(", ")}.{" "}
+                            <Link href={ROUTES.CONTACT} className="underline underline-offset-4 hover:text-white">
+                                Contact our team to discuss your home
+                            </Link>.
                         </p>
 
                         <ul className="mt-10 space-y-5">

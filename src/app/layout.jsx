@@ -145,7 +145,8 @@ export default function RootLayout({ children }) {
                 },
               ],
               priceRange: "₹₹",
-              sameAs: [SITE.mapUrl],
+              sameAs: [SITE.mapUrl, ...Object.values(SITE.social)],
+              areaServed: ["Delhi", "Noida", "Gurugram", "Ghaziabad", "Faridabad"],
               aggregateRating: {
                 "@type": "AggregateRating",
                 ratingValue: "4.9",

@@ -20,7 +20,7 @@ export default function HomeHero() {
           Crafted for Modern Homes in Delhi NCR
         </>
       }
-      description="Custom modular kitchens, wardrobes and bespoke furniture designed for modern homes in Delhi, Ghaziabad, Noida, Gurgaon and across NCR. From space planning and material selection to manufacturing and installation, Kohinoor Kitchens creates practical, premium interiors tailored to your home."
+      description="Kohinoor Kitchens designs, manufactures and installs modular kitchens for homeowners in Delhi, Noida, Gurugram, Ghaziabad and Faridabad. We plan layouts, storage and finishes for apartments and villas, with custom wardrobes and furniture available alongside your kitchen."
       image={heroImage}
       imageAlt="Luxury modular kitchen design for modern Delhi NCR homes"
       primaryAction={{

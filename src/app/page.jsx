@@ -8,11 +8,23 @@ import WhyChooseUs from "@/components/home/WhyChooseUs";
 import DesignProcess from "@/components/home/DesignProcess";
 import Testimonials from "@/components/common/Testimonials";
 import CTASection from "@/components/home/CTASection";
+import HomeFAQ from "@/components/home/HomeFAQ";
+import StructuredData from "@/components/common/StructuredData";
+import { SITE } from "@/constants/siteConfig";
+import socialImage from "@/assets/images/hero-kitchen.jpg";
+
+const title = "Modular Kitchen Designs in Delhi NCR | Kohinoor Kitchens";
+const description = "Explore modular kitchen designs in Delhi NCR with Kohinoor Kitchens. Discover custom layouts, smart storage and finishes for your home.";
+const socialImages = [{
+  url: socialImage.src,
+  width: socialImage.width,
+  height: socialImage.height,
+  alt: "Modular kitchen design by Kohinoor Kitchens",
+}];
 
 export const metadata = {
-  title: "Modular Kitchen Designs in Delhi NCR | Kohinoor Kitchens",
-  description:
-    "Premium modular kitchen designer and manufacturer serving Delhi, Noida, Gurugram, Ghaziabad & Faridabad. L-shaped, U-shaped, island & parallel kitchens with matte finishes, handle-less shutters, smart storage, wardrobes, beds and custom furniture.",
+  title: { absolute: title },
+  description,
   keywords: [
     "modular kitchen Delhi NCR",
     "modular kitchen design Delhi",
@@ -41,17 +53,36 @@ export const metadata = {
     "interior design services Delhi NCR"
   ],
   openGraph: {
-    title: "Modular Kitchen Designs in Delhi NCR | Kohinoor Kitchens",
-    description:
-      "Premium modular kitchens, wardrobes, and custom furniture for modern homes across Delhi, Noida, Gurugram, Ghaziabad & Faridabad.",
+    title,
+    description,
+    url: SITE.url,
+    siteName: SITE.name,
+    images: socialImages,
     type: "website",
     locale: "en_IN",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: socialImages,
   },
 };
 
 export default function HomePage() {
   return (
     <>
+      <StructuredData data={{
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": `${SITE.url}/#webpage`,
+        url: `${SITE.url}/`,
+        name: title,
+        description,
+        inLanguage: "en-IN",
+        about: { "@id": SITE.url },
+        publisher: { "@id": SITE.url },
+      }} />
       <Hero />
       <MarqueeBar />
       <KitchenCategories />
@@ -61,6 +92,7 @@ export default function HomePage() {
       <WhyChooseUs />
       <DesignProcess />
       <Testimonials />
+      <HomeFAQ />
       <CTASection />
     </>
   );
