@@ -1,5 +1,42 @@
 import Container from "@/components/common/Container";
 import SectionHeading from "@/components/common/SectionHeading";
+import { SITE } from "@/constants/siteConfig";
+
+const pageTitle = "Privacy Policy";
+const pageDescription =
+    "Read how Kohinoor Kitchens collects, uses, and protects your enquiry details and analytics data for consultation and interior design services.";
+const pageUrl = `${SITE.url}/privacy/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
+
+export const metadata = {
+    title: pageTitle,
+    description: pageDescription,
+    alternates: {
+        canonical: pageUrl,
+    },
+    openGraph: {
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        url: pageUrl,
+        siteName: SITE.name,
+        type: "website",
+        locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
+    },
+};
 
 const policySections = [
     {
@@ -30,6 +67,7 @@ export default function PrivacyPage() {
             <Container>
                 <div className="max-w-4xl">
                     <SectionHeading
+                        as="h1"
                         tag="Privacy Policy"
                         title="Your Data"
                         italicWord="Matters"

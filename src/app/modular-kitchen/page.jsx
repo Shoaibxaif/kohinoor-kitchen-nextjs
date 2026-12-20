@@ -10,11 +10,24 @@ import FAQ from "@/components/modular-kitchen/FAQ";
 import CTASection from "@/components/home/CTASection";
 import StructuredData from "@/components/common/StructuredData";
 import { ROUTES } from "@/constants/routes";
+import { SITE } from "@/constants/siteConfig";
+
+const pageTitle = "Modular Kitchen Designs in Delhi NCR";
+const pageDescription =
+    "Custom modular kitchen design and installation with smart storage, premium materials, and expert craftsmanship for modern homes in Delhi NCR.";
+const pageUrl = `${SITE.url}/modular-kitchen/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
 
 export const metadata = {
-    title: "Premium Modular Kitchens in Delhi NCR | Kohinoor Kitchens",
-    description:
-        "Custom modular kitchen design and installation with smart storage, premium materials, and expert craftsmanship for modern homes in Delhi NCR.",
+    title: pageTitle,
+    description: pageDescription,
     keywords: [
         "modular kitchens delhi",
         "modular kitchen designers",
@@ -22,6 +35,24 @@ export const metadata = {
         "kitchen storage solutions",
         "premium modular kitchens",
     ],
+    alternates: {
+        canonical: pageUrl,
+    },
+    openGraph: {
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        url: pageUrl,
+        siteName: SITE.name,
+        type: "website",
+        locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
+    },
 };
 
 export default function ModularKitchenPage() {
@@ -52,8 +83,8 @@ export default function ModularKitchenPage() {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kohinoorinterior.in/" },
-            { "@type": "ListItem", position: 2, name: "Modular Kitchens", item: "https://www.kohinoorinterior.in/modular-kitchen" },
+            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
+            { "@type": "ListItem", position: 2, name: "Modular Kitchens", item: pageUrl },
         ],
     };
 

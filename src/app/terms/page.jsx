@@ -1,5 +1,42 @@
 import Container from "@/components/common/Container";
 import SectionHeading from "@/components/common/SectionHeading";
+import { SITE } from "@/constants/siteConfig";
+
+const pageTitle = "Terms of Use";
+const pageDescription =
+    "Review the terms and conditions governing website usage, consultation enquiries, intellectual property, and project estimates at Kohinoor Kitchens.";
+const pageUrl = `${SITE.url}/terms/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
+
+export const metadata = {
+    title: pageTitle,
+    description: pageDescription,
+    alternates: {
+        canonical: pageUrl,
+    },
+    openGraph: {
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        url: pageUrl,
+        siteName: SITE.name,
+        type: "website",
+        locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
+    },
+};
 
 const termsSections = [
     {
@@ -30,6 +67,7 @@ export default function TermsPage() {
             <Container>
                 <div className="max-w-4xl">
                     <SectionHeading
+                        as="h1"
                         tag="Terms of Use"
                         title="Website"
                         italicWord="Agreement"

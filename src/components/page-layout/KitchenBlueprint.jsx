@@ -8,9 +8,12 @@ function KitchenBlueprint({
     italicWord,
     description,
     image,
+    imageAlt,
     points = [],
 }) {
     const isPortrait = image?.height > image?.width;
+    const resolvedAlt =
+        imageAlt || [title, italicWord].filter(Boolean).join(" ");
 
     return (
         <section>
@@ -42,7 +45,7 @@ function KitchenBlueprint({
                     >
                         <Image
                             src={image}
-                            alt={title}
+                            alt={resolvedAlt}
                             fill
                             className="object-contain"
                             sizes="(min-width: 1024px) 50vw, 80vw"

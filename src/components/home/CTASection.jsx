@@ -3,7 +3,20 @@ import Button from "@/components/common/Button";
 import { SITE } from "@/constants/siteConfig";
 import { ROUTES } from "@/constants/routes";
 
-function CTASection() {
+function CTASection({
+    tag = "Free Consultation",
+    title = (
+        <>
+            Ready To Create
+            <br />
+            Your Dream Kitchen?
+        </>
+    ),
+    description = "Schedule a free consultation with our design experts and discover a kitchen tailored to your lifestyle, space, and aesthetic preferences.",
+    primaryLabel = "Book a Free Design Consultation",
+    primaryHref = ROUTES.CONTACT,
+    secondaryLabel = "Call Now",
+}) {
     return (
         <section className="bg-dark py-24 lg:py-32">
             <Container>
@@ -18,7 +31,7 @@ function CTASection() {
               mb-6
             "
                     >
-                        Free Consultation
+                        {tag}
                     </p>
 
                     <h2
@@ -30,9 +43,7 @@ function CTASection() {
               leading-tight
             "
                     >
-                        Ready To Create
-                        <br />
-                        Your Dream Kitchen?
+                        {title}
                     </h2>
 
                     <p
@@ -44,21 +55,19 @@ function CTASection() {
               leading-8
             "
                     >
-                        Schedule a free consultation with our design experts
-                        and discover a kitchen tailored to your lifestyle,
-                        space, and aesthetic preferences.
+                        {description}
                     </p>
 
                     <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4 justify-center">
-                        <Button to={ROUTES.CONTACT}>
-                            Book a Free Design Consultation
+                        <Button variant="light" to={primaryHref}>
+                            {primaryLabel}
                         </Button>
 
                         <Button
                             variant="accent"
                             href={`tel:${SITE.phone}`}
                         >
-                            Call Now
+                            {secondaryLabel}
                         </Button>
                     </div>
 

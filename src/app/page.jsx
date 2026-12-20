@@ -11,14 +11,14 @@ import CTASection from "@/components/home/CTASection";
 import HomeFAQ from "@/components/home/HomeFAQ";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
-import socialImage from "@/assets/images/hero-kitchen.jpg";
 
-const title = "Modular Kitchen Designs in Delhi NCR | Kohinoor Kitchens";
+const title = "Modular Kitchen & Custom Furniture Delhi NCR | Kohinoor Kitchens";
 const description = "Explore modular kitchen designs in Delhi NCR with Kohinoor Kitchens. Discover custom layouts, smart storage and finishes for your home.";
+const pageUrl = `${SITE.url}/`;
 const socialImages = [{
-  url: socialImage.src,
-  width: socialImage.width,
-  height: socialImage.height,
+  url: `${SITE.url}/og-image.jpg`,
+  width: 1200,
+  height: 630,
   alt: "Modular kitchen design by Kohinoor Kitchens",
 }];
 
@@ -52,10 +52,13 @@ export const metadata = {
     "kitchen renovation Delhi NCR",
     "interior design services Delhi NCR"
   ],
+  alternates: {
+    canonical: pageUrl,
+  },
   openGraph: {
     title,
     description,
-    url: SITE.url,
+    url: pageUrl,
     siteName: SITE.name,
     images: socialImages,
     type: "website",

@@ -33,7 +33,7 @@ const Button = ({
         "border border-border text-dark hover:bg-white",
 
         variant === "light" &&
-        "bg-white text-dark hover:bg-accent",
+        "bg-white text-dark hover:bg-accent hover:text-white",
 
         variant === "accent" &&
         `

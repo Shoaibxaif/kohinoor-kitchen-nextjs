@@ -9,11 +9,24 @@ import CTA from "@/components/home/CTASection";
 
 import tvPanelImage from "@/assets/images/tv-panel/hero.jpg";
 import { furnitureFaqs } from "@/data/furnitureFaq";
+import { SITE } from "@/constants/siteConfig";
+
+const pageTitle = "Custom Modern TV Panels in Delhi NCR";
+const pageDescription =
+    "Discover custom TV panels in Delhi NCR with sleek design, hidden storage, and premium craftsmanship for modern interiors.";
+const pageUrl = `${SITE.url}/tv-panels/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
 
 export const metadata = {
-    title: "Custom TV Panels in Delhi NCR | Kohinoor Kitchens",
-    description:
-        "Discover custom TV panels in Delhi NCR with sleek design, hidden storage, and premium craftsmanship for modern interiors.",
+    title: pageTitle,
+    description: pageDescription,
     keywords: [
         "TV panel design Delhi NCR",
         "custom TV unit Delhi",
@@ -22,13 +35,22 @@ export const metadata = {
         "luxury TV panel manufacturer",
     ],
     openGraph: {
-        title: "Custom TV Panels in Delhi NCR | Kohinoor Kitchens",
+        title: `${pageTitle} | ${SITE.name}`,
         description: "Premium custom TV panels in Delhi NCR crafted for modern entertainment spaces and smart storage.",
+        url: pageUrl,
+        siteName: SITE.name,
         type: "website",
         locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
     },
     alternates: {
-        canonical: "https://www.kohinoorinterior.in/tv-panels",
+        canonical: pageUrl,
     },
 };
 
@@ -59,7 +81,17 @@ export default function TVPanelPage() {
             <GallerySection {...gallery} />
             <FAQSection title="TV Panel" italicWord="FAQs" items={furnitureFaqs.tvPanels} />
 
-            <CTA />
+            <CTA
+                tag="Custom TV Units"
+                title={
+                    <>
+                        Ready To Upgrade
+                        <br />
+                        Your Living Room TV Panel?
+                    </>
+                }
+                description="Schedule a free consultation with our design experts for floating entertainment units with concealed cable management and custom finishes."
+            />
         </>
     );
 }

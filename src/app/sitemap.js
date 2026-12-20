@@ -25,7 +25,8 @@ const staticRoutes = [
 ];
 
 function buildUrl(path, priority) {
-  const url = `${SITE.url}${path === "/" ? "" : path}`;
+  const normalizedPath = path === "/" ? "/" : `${path.replace(/\/+$/, "")}/`;
+  const url = `${SITE.url}${normalizedPath}`;
 
   return {
     url,

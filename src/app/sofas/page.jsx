@@ -9,11 +9,24 @@ import CTA from "@/components/home/CTASection";
 
 import sofaImage from "@/assets/images/sofas/hero.jpg";
 import { furnitureFaqs } from "@/data/furnitureFaq";
+import { SITE } from "@/constants/siteConfig";
+
+const pageTitle = "Custom Sofas & Sectionals in Delhi NCR";
+const pageDescription =
+    "Discover premium custom sofas in Delhi NCR designed for comfort, durability, and timeless style in modern living spaces.";
+const pageUrl = `${SITE.url}/sofas/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
 
 export const metadata = {
-    title: "Custom Sofas in Delhi NCR | Kohinoor Kitchens",
-    description:
-        "Discover premium custom sofas in Delhi NCR designed for comfort, durability, and timeless style in modern living spaces.",
+    title: pageTitle,
+    description: pageDescription,
     keywords: [
         "custom sofas Delhi NCR",
         "luxury sofa design Delhi",
@@ -22,13 +35,22 @@ export const metadata = {
         "living room furniture Delhi NCR",
     ],
     openGraph: {
-        title: "Custom Sofas in Delhi NCR | Kohinoor Kitchens",
+        title: `${pageTitle} | ${SITE.name}`,
         description: "Premium custom sofas in Delhi NCR designed for modern living rooms with comfort and style.",
+        url: pageUrl,
+        siteName: SITE.name,
         type: "website",
         locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
     },
     alternates: {
-        canonical: "https://www.kohinoorinterior.in/sofas",
+        canonical: pageUrl,
     },
 };
 
@@ -59,7 +81,17 @@ export default function SofaPage() {
             <GallerySection {...gallery} />
             <FAQSection title="Sofa Design" italicWord="FAQs" items={furnitureFaqs.sofas} />
 
-            <CTA />
+            <CTA
+                tag="Custom Living Room Seating"
+                title={
+                    <>
+                        Ready To Design
+                        <br />
+                        Your Custom Sofa Set?
+                    </>
+                }
+                description="Schedule a free consultation with our design experts for L-shaped, sectional, and upholstered sofas tailored to your living room dimensions and comfort."
+            />
         </>
     );
 }

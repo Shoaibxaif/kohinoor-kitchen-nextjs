@@ -16,6 +16,7 @@ export const kitchenLayouts = {
       description:
         "Discover premium L-shaped modular kitchens in Delhi NCR with smart corner storage, efficient workflow, and elegant finishes for modern homes.",
       image: kitchenImages.lShaped.hero,
+      imageAlt: "Modern L-shaped modular kitchen with corner storage in Delhi NCR",
       buttonText: "Get Free Consultation",
       buttonLink: "/contact",
     },
@@ -63,6 +64,7 @@ export const kitchenLayouts = {
         "The L-Shaped kitchen follows the classic work triangle, ensuring smooth movement between the sink, hob, and refrigerator while maximizing corner storage.",
 
       image: kitchenImages.lShaped.blueprint,
+      imageAlt: "L-shaped modular kitchen layout blueprint showing work triangle",
 
       points: [
         {
@@ -285,6 +287,7 @@ export const kitchenLayouts = {
       description:
         "Explore luxury U-shaped modular kitchens in Delhi NCR designed for maximum workspace, smart storage, and effortless cooking in large homes.",
       image: kitchenImages.uShaped.hero,
+      imageAlt: "Spacious U-shaped modular kitchen with three-wall counters in Delhi NCR",
       buttonText: "Get Free Consultation",
       buttonLink: "/contact",
     },
@@ -332,6 +335,7 @@ export const kitchenLayouts = {
         "The U-shaped kitchen surrounds the user on three sides, offering generous workspace, exceptional storage, and an uninterrupted cooking workflow.",
 
       image: kitchenImages.uShaped.blueprint,
+      imageAlt: "U-shaped modular kitchen layout blueprint with three work zones",
 
       points: [
         {
@@ -520,6 +524,7 @@ export const kitchenLayouts = {
       description:
         "Upgrade to a functional parallel modular kitchen in Delhi NCR with dual work zones, optimized storage, and a sleek modern finish for compact homes.",
       image: kitchenImages.parallel.hero,
+      imageAlt: "Contemporary parallel galley modular kitchen in Delhi NCR",
       buttonText: "Get Free Consultation",
       buttonLink: "/contact",
     },
@@ -566,6 +571,7 @@ export const kitchenLayouts = {
         "The parallel kitchen layout features two opposing countertops that create an efficient work triangle while maximizing storage and countertop space.",
 
       image: kitchenImages.parallel.blueprint,
+      imageAlt: "Parallel modular kitchen layout blueprint showing opposing counters",
 
       points: [
         {
@@ -765,6 +771,7 @@ export const kitchenLayouts = {
         "Create a luxurious island modular kitchen in Delhi NCR with a central workspace, premium storage, and stylish open-plan living for modern homes.",
 
       image: kitchenImages.island.hero,
+      imageAlt: "Luxury open-plan island modular kitchen in Delhi NCR",
 
       buttonText: "Get Free Consultation",
 
@@ -815,6 +822,7 @@ export const kitchenLayouts = {
         "The island kitchen introduces a multifunctional central workspace while maintaining an efficient work triangle around the sink, hob, and refrigerator.",
 
       image: kitchenImages.island.blueprint,
+      imageAlt: "Island modular kitchen layout blueprint with central workspace",
 
       points: [
         {
@@ -1009,6 +1017,7 @@ export const kitchenLayouts = {
         "Choose a space-saving straight modular kitchen in Delhi NCR for compact homes, smart vertical storage, and a clean contemporary style.",
 
       image: kitchenImages.straight.hero,
+      imageAlt: "Compact single-wall straight modular kitchen in Delhi NCR",
 
       buttonText: "Get Free Consultation",
 
@@ -1059,6 +1068,7 @@ export const kitchenLayouts = {
         "A straight kitchen arranges all cabinets, appliances, and workstations along a single wall, creating a clean, efficient, and space-saving cooking environment.",
 
       image: kitchenImages.straight.blueprint,
+      imageAlt: "Straight single-wall modular kitchen layout blueprint",
 
       points: [
         {

@@ -8,11 +8,24 @@ import wardrobeImage from "@/assets/images/wardrobe/hero.jpg";
 
 import CTA from "@/components/home/CTASection";
 import { furnitureFaqs } from "@/data/furnitureFaq";
+import { SITE } from "@/constants/siteConfig";
+
+const pageTitle = "Modular Wardrobes in Ghaziabad & Delhi NCR";
+const pageDescription =
+    "Explore premium modular wardrobes in Ghaziabad and Delhi NCR with smart storage, modern finishes, and custom interiors.";
+const pageUrl = `${SITE.url}/wardrobes/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
 
 export const metadata = {
-    title: "Custom Modular Wardrobes in Ghaziabad | Kohinoor Kitchens",
-    description:
-        "Explore premium modular wardrobes in Ghaziabad and Delhi NCR with smart storage, modern finishes, and custom interiors.",
+    title: pageTitle,
+    description: pageDescription,
     keywords: [
         "modular wardrobes Ghaziabad",
         "custom wardrobes Delhi NCR",
@@ -21,13 +34,22 @@ export const metadata = {
         "bedroom storage solutions",
     ],
     openGraph: {
-        title: "Custom Modular Wardrobes in Ghaziabad | Kohinoor Kitchens",
+        title: `${pageTitle} | ${SITE.name}`,
         description: "Premium modular wardrobes in Ghaziabad and Delhi NCR designed to maximize storage and style.",
+        url: pageUrl,
+        siteName: SITE.name,
         type: "website",
         locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
     },
     alternates: {
-        canonical: "https://www.kohinoorinterior.in/wardrobes",
+        canonical: pageUrl,
     },
 };
 
@@ -57,7 +79,17 @@ export default function WardrobePage() {
             <GallerySection {...gallery} />
             <FAQSection title="Wardrobe" italicWord="FAQs" items={furnitureFaqs.wardrobes} />
 
-            <CTA />
+            <CTA
+                tag="Custom Wardrobes"
+                title={
+                    <>
+                        Ready To Design
+                        <br />
+                        Your Custom Wardrobe?
+                    </>
+                }
+                description="Schedule a free consultation with our design experts for sliding, hinged, or walk-in wardrobes tailored to your bedroom dimensions and storage needs."
+            />
         </>
     );
 }

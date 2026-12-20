@@ -9,11 +9,24 @@ import CTA from "@/components/home/CTASection";
 
 import bedImage from "@/assets/images/beds/hero.jpg";
 import { furnitureFaqs } from "@/data/furnitureFaq";
+import { SITE } from "@/constants/siteConfig";
+
+const pageTitle = "Custom Hydraulic Storage Beds in Delhi NCR";
+const pageDescription =
+    "Explore premium custom storage beds in Delhi NCR with elegant designs, smart organization, and durable craftsmanship for modern bedrooms.";
+const pageUrl = `${SITE.url}/beds/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
 
 export const metadata = {
-    title: "Custom Storage Beds in Delhi NCR | Kohinoor Kitchens",
-    description:
-        "Explore premium custom storage beds in Delhi NCR with elegant designs, smart organization, and durable craftsmanship for modern bedrooms.",
+    title: pageTitle,
+    description: pageDescription,
     keywords: [
         "custom beds Delhi NCR",
         "storage bed design Delhi",
@@ -22,13 +35,22 @@ export const metadata = {
         "hydraulic storage bed",
     ],
     openGraph: {
-        title: "Custom Storage Beds in Delhi NCR | Kohinoor Kitchens",
+        title: `${pageTitle} | ${SITE.name}`,
         description: "Premium custom storage beds in Delhi NCR designed for comfort, style, and smart bedroom organization.",
+        url: pageUrl,
+        siteName: SITE.name,
         type: "website",
         locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
     },
     alternates: {
-        canonical: "https://www.kohinoorinterior.in/beds",
+        canonical: pageUrl,
     },
 };
 
@@ -59,7 +81,17 @@ export default function BedPage() {
             <GallerySection {...gallery} />
             <FAQSection title="Bed Design" italicWord="FAQs" items={furnitureFaqs.beds} />
 
-            <CTA />
+            <CTA
+                tag="Custom Bedroom Furniture"
+                title={
+                    <>
+                        Ready To Build
+                        <br />
+                        Your Custom Storage Bed?
+                    </>
+                }
+                description="Schedule a free consultation with our design experts for hydraulic storage, king, and queen beds crafted to suit your bedroom across Delhi NCR."
+            />
         </>
     );
 }

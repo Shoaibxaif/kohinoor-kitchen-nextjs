@@ -6,11 +6,42 @@ import Testimonials from "@/components/common/Testimonials";
 import ProjectFAQ from "@/components/projects/ProjectFAQ";
 import CTA from "@/components/home/CTASection";
 import StructuredData from "@/components/common/StructuredData";
+import { SITE } from "@/constants/siteConfig";
+
+const pageTitle = "Modular Kitchen & Interior Projects Delhi NCR";
+const pageDescription =
+    "Explore our collection of luxury modular kitchens, wardrobes, and custom furniture projects designed for apartments and villas across Delhi NCR.";
+const pageUrl = `${SITE.url}/projects/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
 
 export const metadata = {
-    title: "Our Projects",
-    description:
-        "Explore our collection of luxury modular kitchens designed for apartments, villas, and modern homes across Delhi NCR.",
+    title: pageTitle,
+    description: pageDescription,
+    alternates: {
+        canonical: pageUrl,
+    },
+    openGraph: {
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        url: pageUrl,
+        siteName: SITE.name,
+        type: "website",
+        locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
+    },
 };
 
 export default function ProjectsPage() {
@@ -18,8 +49,8 @@ export default function ProjectsPage() {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kohinoorinterior.in/" },
-            { "@type": "ListItem", position: 2, name: "Projects", item: "https://www.kohinoorinterior.in/projects" },
+            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
+            { "@type": "ListItem", position: 2, name: "Projects", item: pageUrl },
         ],
     };
 
@@ -32,7 +63,17 @@ export default function ProjectsPage() {
             <ProcessTimeline />
             <Testimonials />
             <ProjectFAQ />
-            <CTA />
+            <CTA
+                tag="Plan Your Space"
+                title={
+                    <>
+                        Inspired By
+                        <br />
+                        Our Completed Work?
+                    </>
+                }
+                description="Share your floor plan and ideas with our team to get a custom design proposal for modular kitchens, wardrobes, and home furniture across Delhi NCR."
+            />
         </>
     );
 }

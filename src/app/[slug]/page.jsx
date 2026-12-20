@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { kitchenLayouts } from "@/data/kitchenLayouts";
+import { SITE } from "@/constants/siteConfig";
 
 import LayoutHero from "@/components/page-layout/LayoutHero";
 import QuickFacts from "@/components/page-layout/QuickFacts";
@@ -19,11 +20,11 @@ const slugMap = {
 };
 
 const titleMap = {
-    "l-shaped-kitchen": "L-Shaped Kitchen",
-    "u-shaped-kitchen": "U-Shaped Kitchen",
-    "parallel-kitchen": "Parallel Kitchen",
-    "island-kitchen": "Island Kitchen",
-    "straight-kitchen": "Straight Kitchen",
+    "l-shaped-kitchen": "L-Shaped",
+    "u-shaped-kitchen": "U-Shaped",
+    "parallel-kitchen": "Parallel",
+    "island-kitchen": "Island",
+    "straight-kitchen": "Straight",
 };
 
 // Static export can only serve the layouts generated below. Unknown slugs
@@ -40,20 +41,47 @@ export async function generateMetadata({ params }) {
     const key = slugMap[slug];
     if (!key) return {};
 
-    const { hero } = kitchenLayouts[key];
-    const pageTitle = `${titleMap[slug]} Modular Kitchen Design in Delhi NCR`;
-    const pageDescription = `Explore premium ${titleMap[slug]} modular kitchens in Delhi NCR with smart storage, efficient workflow, and luxury finishes for modern homes.`;
+    const layoutName = titleMap[slug];
+    const pageTitle = `${layoutName} Modular Kitchen Designs Delhi NCR`;
+    const pageDescription = `Explore premium ${layoutName} modular kitchens in Delhi NCR with smart storage, efficient workflow, and luxury finishes for modern homes.`;
+    const pageUrl = `${SITE.url}/${slug}/`;
+    const socialImages = [
+        {
+            url: `${SITE.url}/og-image.jpg`,
+            width: 1200,
+            height: 630,
+            alt: `${layoutName} modular kitchen design by ${SITE.name}`,
+        },
+    ];
 
     return {
         title: pageTitle,
         description: pageDescription,
         keywords: [
-            `${titleMap[slug]} modular kitchen`,
-            `${titleMap[slug]} kitchen design`,
+            `${layoutName} modular kitchen`,
+            `${layoutName} kitchen design`,
             "modular kitchen Delhi NCR",
             "luxury modular kitchen",
             "custom kitchen design",
         ],
+        alternates: {
+            canonical: pageUrl,
+        },
+        openGraph: {
+            title: `${pageTitle} | ${SITE.name}`,
+            description: pageDescription,
+            url: pageUrl,
+            siteName: SITE.name,
+            type: "website",
+            locale: "en_IN",
+            images: socialImages,
+        },
+        twitter: {
+            card: "summary_large_image",
+            title: `${pageTitle} | ${SITE.name}`,
+            description: pageDescription,
+            images: socialImages,
+        },
     };
 }
 
