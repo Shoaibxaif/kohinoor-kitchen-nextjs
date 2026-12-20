@@ -22,7 +22,10 @@ const playfairDisplay = Playfair_Display({
 export const metadata = {
   metadataBase: new URL(SITE.url),
   verification: {
-    google: "Lv1BzMN_Ktu7DSy-TPTVT3z-L2y_Djk-wa5sR90j66w",
+    google: [
+      "Lv1BzMN_Ktu7DSy-TPTVT3z-L2y_Djk-wa5sR90j66w",
+      "HV6dZ1J6HwZo9E0tyK1J3pvxgGZpccy6VfYjamUIgkc",
+    ],
   },
   title: {
     default: `${SITE.name} | Luxury Modular Kitchens & Furniture`,
@@ -80,6 +83,15 @@ export default function RootLayout({ children }) {
     <html lang="en" suppressHydrationWarning className={playfairDisplay.className} data-scroll-behavior="smooth">
       <head>
         <meta name="theme-color" content="#f7f5f0" />
+        <Script id="google-tag-manager" strategy="afterInteractive">
+          {`
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-MLB2MZHH');
+          `}
+        </Script>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-3DFZ1K222N"
           strategy="afterInteractive"
@@ -94,6 +106,15 @@ export default function RootLayout({ children }) {
         </Script>
       </head>
       <body suppressHydrationWarning className={dmSans.className}>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-MLB2MZHH"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+            title="Google Tag Manager"
+          />
+        </noscript>
         <Navbar />
         <main>{children}</main>
         <Footer />
