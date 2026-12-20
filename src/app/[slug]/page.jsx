@@ -42,7 +42,7 @@ export async function generateMetadata({ params }) {
     if (!key) return {};
 
     const layoutName = titleMap[slug];
-    const pageTitle = `${layoutName} Modular Kitchen Designs Delhi NCR`;
+    const pageTitle = `${layoutName} Modular Kitchen Delhi NCR`;
     const pageDescription = `Explore premium ${layoutName} modular kitchens in Delhi NCR with smart storage, efficient workflow, and luxury finishes for modern homes.`;
     const pageUrl = `${SITE.url}/${slug}/`;
     const socialImages = [

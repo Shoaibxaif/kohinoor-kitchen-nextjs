@@ -10,23 +10,23 @@ const faqs = [
   },
   {
     question: "How much does a modular kitchen cost in Delhi NCR?",
-    answer: "The cost depends on your kitchen dimensions, layout, cabinet materials, shutter finishes, hardware and accessories. Kohinoor Kitchens prepares a tailored quote after discussing your requirements. Share your measurements and preferred layout to start planning your budget.",
+    answer: "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Kohinoor Modular Kitchen provides a free site measurement and itemized quotation after discussing your requirements.",
   },
   {
     question: "How should I plan my kitchen installation timeline?",
-    answer: "Plan for consultation, measurements, design approval, manufacturing and installation. Ask our team to confirm the schedule for your specific scope before arranging other renovation work; material choices and site readiness should be discussed during planning.",
+    answer: "Most modular kitchen projects are completed within 3 to 4 weeks from final design approval, covering factory manufacturing, delivery, and on-site installation. Confirm site readiness and schedule with our team before coordinating other renovation work.",
   },
   {
     question: "Which materials and finishes can I choose?",
-    answer: "Our kitchen range includes plywood and HDHMR cabinet options, along with finishes such as acrylic and matte surfaces. Discuss moisture exposure, maintenance, appearance and budget with our team to select the combination for your kitchen.",
+    answer: "Our kitchen range includes BWP marine plywood and HDHMR cabinet options, along with finishes such as matte laminate, acrylic, and PU surfaces. Discuss moisture exposure, maintenance, appearance, and budget with our team to select the right combination.",
   },
   {
-    question: "Which areas does Kohinoor Kitchens serve?",
-    answer: "Kohinoor Kitchens is based in Ghaziabad and serves homeowners across Delhi NCR, including Delhi, Noida, Gurugram, Ghaziabad and Faridabad. Contact our team with your project location to discuss a consultation.",
+    question: "Which areas does Kohinoor Modular Kitchen serve?",
+    answer: "Kohinoor Modular Kitchen is based in Ghaziabad with primary service across Delhi NCR (Delhi, Noida, Gurugram, Ghaziabad, and Faridabad). Select turnkey projects outside NCR are available on consultation.",
   },
   {
     question: "Can I plan wardrobes and furniture alongside my kitchen?",
-    answer: "Yes. Alongside modular kitchens, Kohinoor Kitchens offers custom wardrobes, beds, sofas, TV panels and dining furniture. You can discuss these together when planning storage and finishes for your home.",
+    answer: "Yes. Alongside modular kitchens, Kohinoor Modular Kitchen offers custom wardrobes, beds, sofas, TV panels, and dining furniture. You can discuss these together when planning storage and finishes for your home.",
   },
 ];
 

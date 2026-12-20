@@ -11,7 +11,7 @@ import sofaImage from "@/assets/images/sofas/hero.jpg";
 import { furnitureFaqs } from "@/data/furnitureFaq";
 import { SITE } from "@/constants/siteConfig";
 
-const pageTitle = "Custom Sofas & Sectionals in Delhi NCR";
+const pageTitle = "Custom Sofas & Sectionals Delhi NCR";
 const pageDescription =
     "Discover premium custom sofas in Delhi NCR designed for comfort, durability, and timeless style in modern living spaces.";
 const pageUrl = `${SITE.url}/sofas/`;

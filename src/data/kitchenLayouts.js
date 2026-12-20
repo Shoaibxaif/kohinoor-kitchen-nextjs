@@ -275,7 +275,7 @@ export const kitchenLayouts = {
         {
           question: "How much does an L-Shaped kitchen cost?",
           answer:
-            "The final cost depends on size, materials, finishes, hardware, and accessories. We provide customized quotations after consultation.",
+            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
         },
       ],
     },
@@ -496,12 +496,12 @@ export const kitchenLayouts = {
           question:
             "Can a U-Shaped kitchen include a breakfast counter or island?",
           answer:
-            "Yes, If the kitchen has sufficient floor space, one side of the U-shaped layout can be extended into a breakfast counter, or an island can be added while maintaining comfortable circulation space.",
+            "Yes. If the kitchen has sufficient floor space, one side of the U-shaped layout can be extended into a breakfast counter, or an island can be added while maintaining comfortable circulation space.",
         },
         {
           question: "How much space is required for a U-Shaped kitchen?",
           answer:
-            "To ensure optimal flow and functionality, U-shaped kitchens work best in medium-to-large spaces. A minimum width of 8–15 feet is typically recommended, though the precise requirement depends on your choice of cabinets and appliance layout.",
+            "U-shaped kitchens require a minimum width of 8 feet, with 10–12 feet ideal for two cooks and roughly 100–120+ sq.ft of floor area for comfortable movement between all three counters.",
         },
         {
           question:
@@ -512,7 +512,7 @@ export const kitchenLayouts = {
         {
           question: "What is the starting cost of a U-Shaped modular kitchen?",
           answer:
-            "The cost depends on the kitchen size, layout, selected materials, finishes, hardware, and accessories. Following an initial design consultation, we provide a detailed quote that suits your requirements and space.",
+            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
         },
       ],
     },
@@ -604,14 +604,14 @@ export const kitchenLayouts = {
       italicWord: "Solutions",
 
       description:
-        "Every Kohinoor kitchen is equipped with premium storage accessories that maximize space, improve organization, and enhance everyday convenience.",
+        "Every Kohinoor parallel kitchen uses straight-run storage accessories that maximize opposing-wall capacity without dead corners.",
 
       items: [
         {
-          title: "Magic Corner",
-          image: kitchenImages.storage.magicCorner,
+          title: "Tandem Box Drawers",
+          image: kitchenImages.storage.softClose,
           description:
-            "Transform blind corner cabinets into fully accessible storage with smooth pull-out shelves.",
+            "Heavy-duty deep drawers built for heavy cookware, pressure cookers, and daily dinnerware with smooth full extension.",
         },
         {
           title: "Tall Pantry Unit",
@@ -638,10 +638,10 @@ export const kitchenLayouts = {
             "Premium soft-close channels ensure silent, smooth, and long-lasting drawer operation.",
         },
         {
-          title: "Carousel Corner Unit",
-          image: kitchenImages.storage.carousel,
+          title: "Under-Sink Pull-Out Unit",
+          image: kitchenImages.storage.bottlePullout,
           description:
-            "Rotating shelves provide effortless access to cookware stored deep inside corner cabinets.",
+            "Moisture-safe pull-out organizer designed for detergents, scrubbers, and everyday cleaning essentials beneath the sink.",
         },
       ],
     },
@@ -739,7 +739,7 @@ export const kitchenLayouts = {
         {
           question: "How much space is required for a parallel kitchen?",
           answer:
-            "A comfortable parallel kitchen typically requires at least 8–10 feet of clearance between the two countertops, ensuring smooth movement and easy access.",
+            "A comfortable parallel kitchen needs 3.5 to 4.5 feet of aisle clearance between the two opposing countertops (minimum 3 feet for a single cook). Including two 2-foot counters, total kitchen width is typically 7.5 to 8.5 feet.",
         },
         {
           question:
@@ -756,7 +756,7 @@ export const kitchenLayouts = {
         {
           question: "What is the starting cost of a parallel modular kitchen?",
           answer:
-            "The cost depends on the kitchen size, layout, selected materials, finishes, hardware, and accessories. Following an initial design consultation, we provide a detailed quote that suits your requirements and space.",
+            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
         },
       ],
     },
@@ -977,12 +977,12 @@ export const kitchenLayouts = {
         {
           question: "How much space is required for an island kitchen?",
           answer:
-            "An island kitchen works best in medium to large homes where there is enough clearance around the island for comfortable movement. Typically, at least 20-25 feet of circulation space is recommended on all sides.",
+            "An island kitchen requires 3 to 4 feet (36–48 inches) of clearance on all sides of the island for comfortable circulation and appliance access. This layout works best in kitchens of roughly 150+ sq.ft (12×12 ft or larger) or open-plan living spaces.",
         },
         {
           question: "Can an island include a sink or cooktop?",
           answer:
-            "Yes, Depending on the design, the island can accommodate a sink, cooktop, breakfast counter, or additional storage, making it a highly versatile workspace.",
+            "Yes. Depending on the design, the island can accommodate a sink, cooktop, breakfast counter, or additional storage, making it a highly versatile workspace.",
         },
         {
           question: "Is an island kitchen suitable for apartments?",
@@ -1002,7 +1002,7 @@ export const kitchenLayouts = {
         {
           question: "What is the starting cost of an island modular kitchen?",
           answer:
-            "The cost depends on the kitchen size, layout, selected materials, finishes, hardware, and accessories. Following an initial design consultation, we provide a detailed quote that suits your requirements and space."
+            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
         },
       ],
     },
@@ -1101,14 +1101,14 @@ export const kitchenLayouts = {
       italicWord: "Solutions",
 
       description:
-        "Every Kohinoor kitchen is equipped with premium storage accessories that maximize space, improve organization, and enhance everyday convenience.",
+        "Every Kohinoor straight kitchen prioritizes vertical and linear storage solutions built for single-wall efficiency without corner units.",
 
       items: [
         {
-          title: "Magic Corner",
-          image: kitchenImages.storage.magicCorner,
+          title: "Ceiling-Height Loft Cabinets",
+          image: kitchenImages.storage.pantry,
           description:
-            "Transform blind corner cabinets into fully accessible storage with smooth pull-out shelves.",
+            "Maximize single-wall height with deep overhead lofts for occasional cookware, festive serveware, and bulk supplies.",
         },
         {
           title: "Tall Pantry Unit",
@@ -1135,10 +1135,10 @@ export const kitchenLayouts = {
             "Premium soft-close channels ensure silent, smooth, and long-lasting drawer operation.",
         },
         {
-          title: "Carousel Corner Unit",
-          image: kitchenImages.storage.carousel,
+          title: "Mid-Way Hanging Organizer & Wicker Baskets",
+          image: kitchenImages.storage.cutlery,
           description:
-            "Rotating shelves provide effortless access to cookware stored deep inside corner cabinets.",
+            "Keep daily ladles, spice racks, and tools on an accessible wall rail paired with breathable wicker baskets for vegetables and dry storage.",
         },
       ],
     },
@@ -1252,7 +1252,7 @@ export const kitchenLayouts = {
         {
           question: "What is the starting cost of a straight modular kitchen?",
           answer:
-            "The cost depends on the kitchen size, materials, finishes, hardware, and accessories. A premium straight modular kitchen generally starts from around ₹1.8 lakhs.",
+            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
         },
       ],
     },

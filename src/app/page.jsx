@@ -12,14 +12,14 @@ import HomeFAQ from "@/components/home/HomeFAQ";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
 
-const title = "Modular Kitchen & Custom Furniture Delhi NCR | Kohinoor Kitchens";
-const description = "Explore modular kitchen designs in Delhi NCR with Kohinoor Kitchens. Discover custom layouts, smart storage and finishes for your home.";
+const title = "Modular Kitchen & Furniture Delhi NCR | Kohinoor Modular Kitchen";
+const description = "Explore modular kitchen designs in Delhi NCR with Kohinoor Modular Kitchen. Discover custom layouts, smart storage and finishes for your home.";
 const pageUrl = `${SITE.url}/`;
 const socialImages = [{
   url: `${SITE.url}/og-image.jpg`,
   width: 1200,
   height: 630,
-  alt: "Modular kitchen design by Kohinoor Kitchens",
+  alt: "Modular kitchen design by Kohinoor Modular Kitchen",
 }];
 
 export const metadata = {

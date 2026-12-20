@@ -11,7 +11,7 @@ import bedImage from "@/assets/images/beds/hero.jpg";
 import { furnitureFaqs } from "@/data/furnitureFaq";
 import { SITE } from "@/constants/siteConfig";
 
-const pageTitle = "Custom Hydraulic Storage Beds in Delhi NCR";
+const pageTitle = "Custom Storage Beds in Delhi NCR";
 const pageDescription =
     "Explore premium custom storage beds in Delhi NCR with elegant designs, smart organization, and durable craftsmanship for modern bedrooms.";
 const pageUrl = `${SITE.url}/beds/`;

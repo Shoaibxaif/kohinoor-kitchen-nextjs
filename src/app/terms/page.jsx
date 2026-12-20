@@ -4,7 +4,7 @@ import { SITE } from "@/constants/siteConfig";
 
 const pageTitle = "Terms of Use";
 const pageDescription =
-    "Review the terms and conditions governing website usage, consultation enquiries, intellectual property, and project estimates at Kohinoor Kitchens.";
+    "Review the terms and conditions governing website usage, consultation enquiries, intellectual property, and project estimates at Kohinoor Modular Kitchen.";
 const pageUrl = `${SITE.url}/terms/`;
 const socialImages = [
     {
@@ -52,7 +52,7 @@ const termsSections = [
     {
         title: "Property & Content",
         content:
-            "All content on this website, including text, images, graphics, branding, design concepts, and service information, remains the property of Kohinoor Kitchens unless otherwise noted. Reproduction or use without permission is not allowed.",
+            "All content on this website, including text, images, graphics, branding, design concepts, and service information, remains the property of Kohinoor Modular Kitchen unless otherwise noted. Reproduction or use without permission is not allowed.",
     },
     {
         title: "Disclaimer",
@@ -76,7 +76,7 @@ export default function TermsPage() {
 
                 <div className="mt-12 rounded-[2rem] border border-border bg-white p-6 shadow-sm md:p-10 lg:p-12">
                     <p className="max-w-3xl text-lg leading-8 text-mid">
-                        By using Kohinoor Kitchens’ website, you agree to use the site responsibly and understand that all project-related communications are intended to support your interior and furniture enquiry process.
+                        By using Kohinoor Modular Kitchen’s website, you agree to use the site responsibly and understand that all project-related communications are intended to support your interior and furniture enquiry process.
                     </p>
                 </div>
 

@@ -12,7 +12,7 @@ export default function AboutHero() {
   return (
     <Hero
       variant="split"
-      subtitle="About Kohinoor Kitchens"
+      subtitle="About Kohinoor Modular Kitchen"
       title={
         <>
           Crafting Beautiful
@@ -21,9 +21,9 @@ export default function AboutHero() {
           <span className="italic text-accent">Modern Living</span>
         </>
       }
-      description="At Kohinoor Kitchens, we believe every modular kitchen should be as functional as it is beautiful. Combining thoughtful design, premium materials, and expert craftsmanship, we create custom kitchens that become the heart of every home in Delhi NCR."
+      description="At Kohinoor Modular Kitchen, we believe every modular kitchen should be as functional as it is beautiful. Combining thoughtful design, premium materials, and expert craftsmanship, we create custom kitchens that become the heart of every home in Delhi NCR."
       image={heroImage}
-      imageAlt="Kohinoor Kitchens"
+      imageAlt="Kohinoor Modular Kitchen"
       primaryAction={{
         label: "Book a Free Design Consultation",
         to: ROUTES.CONTACT,

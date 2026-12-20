@@ -11,7 +11,7 @@ import diningImage from "@/assets/images/dining/hero.jpg";
 import { furnitureFaqs } from "@/data/furnitureFaq";
 import { SITE } from "@/constants/siteConfig";
 
-const pageTitle = "Custom Dining Tables & Sets in Delhi NCR";
+const pageTitle = "Custom Dining Sets in Delhi NCR";
 const pageDescription =
     "Explore premium dining furniture in Delhi NCR with elegant dining tables, chairs, and crafted finishes for modern homes.";
 const pageUrl = `${SITE.url}/dining-furniture/`;

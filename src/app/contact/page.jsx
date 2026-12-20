@@ -6,9 +6,9 @@ import CTA from "@/components/home/CTASection";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
 
-const pageTitle = "Contact Showroom — Free Kitchen Consultation";
+const pageTitle = "Contact Showroom — Free Quote";
 const pageDescription =
-    "Schedule a free consultation with Kohinoor Kitchens for premium modular kitchen design, manufacture, and installation across Delhi NCR.";
+    "Schedule a free consultation with Kohinoor Modular Kitchen for premium modular kitchen design, manufacture, and installation across Delhi NCR.";
 const pageUrl = `${SITE.url}/contact/`;
 const socialImages = [
     {

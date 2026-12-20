@@ -10,7 +10,7 @@ import CTA from "@/components/home/CTASection";
 import { furnitureFaqs } from "@/data/furnitureFaq";
 import { SITE } from "@/constants/siteConfig";
 
-const pageTitle = "Modular Wardrobes in Ghaziabad & Delhi NCR";
+const pageTitle = "Modular Wardrobes Ghaziabad & NCR";
 const pageDescription =
     "Explore premium modular wardrobes in Ghaziabad and Delhi NCR with smart storage, modern finishes, and custom interiors.";
 const pageUrl = `${SITE.url}/wardrobes/`;

@@ -41,7 +41,7 @@ function WhyKohinoor() {
                     <p className="text-muted leading-8">
                         A modular kitchen is more than cabinetry. It is a thoughtfully
                         planned cooking space with smart storage, premium kitchen materials,
-                        and a layout optimized for modern living. At Kohinoor Kitchens, we
+                        and a layout optimized for modern living. At Kohinoor Modular Kitchen, we
                         build custom modular kitchens for homes across Delhi NCR that look
                         beautiful, work efficiently, and stand the test of time.
                     </p>

@@ -109,7 +109,7 @@ function Footer() {
       leading-8
     "
                 >
-                    Kohinoor Kitchens is a trusted modular kitchen manufacturer in Delhi NCR with 18+ years of experience and 6000+ kitchens delivered. We design and build premium modular kitchens with smart storage, quality materials, and expert craftsmanship for modern homes.
+                    Kohinoor Modular Kitchen is a trusted modular kitchen manufacturer in Delhi NCR with 18+ years of experience and 6000+ kitchens delivered. We design and build premium modular kitchens with smart storage, quality materials, and expert craftsmanship for modern homes.
                 </p>
             </div>
 
@@ -212,8 +212,11 @@ function Footer() {
                     <div className="flex items-start gap-3">
                         <MapPin size={18} className="mt-1 flex-shrink-0 text-accent" />
                         <div>
-                            {SITE.address.map((line) => (
-                                <p key={line}>{line}</p>
+                            {SITE.address.map((line, index) => (
+                                <p key={line}>
+                                    {line}
+                                    {index < SITE.address.length - 1 ? ", " : ""}
+                                </p>
                             ))}
                         </div>
                     </div>
@@ -263,11 +266,11 @@ function Footer() {
         "
         >
             <p className="text-[#7a7a73] text-sm">
-                © {new Date().getFullYear()} Kohinoor Kitchens. All rights reserved.
+                © {new Date().getFullYear()} Kohinoor Modular Kitchen. All rights reserved.
             </p>
 
             <p className="text-[#7a7a73] text-sm">
-                Designed for Kohinoor Kitchens.
+                Designed for Kohinoor Modular Kitchen.
             </p>
         </div>
 

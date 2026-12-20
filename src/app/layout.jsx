@@ -28,7 +28,7 @@ export const metadata = {
     template: `%s | ${SITE.name}`,
   },
   description:
-    "Kohinoor Kitchens designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
+    "Kohinoor Modular Kitchen designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
   keywords: [
     "modular kitchen Delhi NCR",
     "custom wardrobes Delhi NCR",
@@ -48,7 +48,7 @@ export const metadata = {
   openGraph: {
     title: SITE.name,
     description:
-      "Kohinoor Kitchens designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
+      "Kohinoor Modular Kitchen designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
     siteName: SITE.name,
     type: "website",
     locale: "en_IN",
@@ -65,7 +65,7 @@ export const metadata = {
     card: "summary_large_image",
     title: SITE.name,
     description:
-      "Kohinoor Kitchens designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
+      "Kohinoor Modular Kitchen designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
     images: [`${SITE.url}/og-image.jpg`],
   },
   robots: {
@@ -105,13 +105,14 @@ export default function RootLayout({ children }) {
               "@type": "LocalBusiness",
               "@id": SITE.url,
               name: SITE.name,
+              alternateName: "Kohinoor Kitchens",
               url: SITE.url,
               telephone: SITE.phone,
               email: SITE.email,
               logo: `${SITE.url}/logo.png`,
               image: `${SITE.url}/og-image.jpg`,
               description:
-                "Kohinoor Kitchens designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
+                "Kohinoor Modular Kitchen designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
               address: {
                 "@type": "PostalAddress",
                 streetAddress: "G-396, Shaheed Nagar",

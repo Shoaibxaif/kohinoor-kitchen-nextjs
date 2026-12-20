@@ -4,7 +4,7 @@ import { SITE } from "@/constants/siteConfig";
 
 const pageTitle = "Privacy Policy";
 const pageDescription =
-    "Read how Kohinoor Kitchens collects, uses, and protects your enquiry details and analytics data for consultation and interior design services.";
+    "Read how Kohinoor Modular Kitchen collects, uses, and protects your enquiry details and analytics data for consultation and interior design services.";
 const pageUrl = `${SITE.url}/privacy/`;
 const socialImages = [
     {
@@ -76,7 +76,7 @@ export default function PrivacyPage() {
 
                 <div className="mt-12 rounded-[2rem] border border-border bg-white p-6 shadow-sm md:p-10 lg:p-12">
                     <p className="max-w-3xl text-lg leading-8 text-mid">
-                        At Kohinoor Kitchens, we respect your privacy and are committed to protecting the information you share with us.
+                        At Kohinoor Modular Kitchen, we respect your privacy and are committed to protecting the information you share with us.
                         We use your details responsibly to provide a smooth consultation and project experience.
                     </p>
                 </div>

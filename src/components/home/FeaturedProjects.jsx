@@ -70,7 +70,7 @@ function FeaturedProjects() {
                                 <div className="relative overflow-hidden h-[450px]">
                                     <Image
                                         src={project.image}
-                                        alt={`${project.type} interior design, ${project.location} — Kohinoor Kitchens`}
+                                        alt={`${project.type} interior design, ${project.location} — Kohinoor Modular Kitchen`}
                                         fill
                                         loading="lazy"
                                         sizes="(min-width: 1024px) 33vw, 100vw"

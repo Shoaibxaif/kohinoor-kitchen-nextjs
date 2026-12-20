@@ -11,8 +11,9 @@ import CTASection from "@/components/home/CTASection";
 import StructuredData from "@/components/common/StructuredData";
 import { ROUTES } from "@/constants/routes";
 import { SITE } from "@/constants/siteConfig";
+import { modularKitchenFaqs } from "@/data/modularKitchenFaq";
 
-const pageTitle = "Modular Kitchen Designs in Delhi NCR";
+const pageTitle = "Modular Kitchen Designs Delhi NCR";
 const pageDescription =
     "Custom modular kitchen design and installation with smart storage, premium materials, and expert craftsmanship for modern homes in Delhi NCR.";
 const pageUrl = `${SITE.url}/modular-kitchen/`;
@@ -59,24 +60,14 @@ export default function ModularKitchenPage() {
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        mainEntity: [
-            {
-                "@type": "Question",
-                name: "How much does a modular kitchen cost in Delhi NCR?",
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Costs vary based on kitchen size, materials, finish, accessories, and hardware brands. Our premium modular kitchens in Delhi NCR typically start from ₹1.5 lakh, with tailored quotations after a detailed design consultation.",
-                },
+        mainEntity: modularKitchenFaqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.question,
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: faq.answer,
             },
-            {
-                "@type": "Question",
-                name: "Which material is best for a modular kitchen?",
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "HDHMR board and marine plywood are top choices for modular kitchen cabinets due to their moisture resistance, strength, and long-term durability.",
-                },
-            },
-        ],
+        })),
     };
 
     const breadcrumbSchema = {

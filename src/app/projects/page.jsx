@@ -8,7 +8,7 @@ import CTA from "@/components/home/CTASection";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
 
-const pageTitle = "Modular Kitchen & Interior Projects Delhi NCR";
+const pageTitle = "Kitchen & Interior Projects NCR";
 const pageDescription =
     "Explore our collection of luxury modular kitchens, wardrobes, and custom furniture projects designed for apartments and villas across Delhi NCR.";
 const pageUrl = `${SITE.url}/projects/`;

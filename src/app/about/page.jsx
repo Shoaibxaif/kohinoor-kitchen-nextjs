@@ -11,9 +11,9 @@ import FAQ from "@/components/projects/ProjectFAQ";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
 
-const pageTitle = "About Us — Modular Kitchens in Delhi NCR";
+const pageTitle = "About Us — Delhi NCR Showroom";
 const pageDescription =
-    "Discover Kohinoor Kitchens: 18+ years of experience and 6000+ kitchens delivered across Delhi NCR, creating premium modular kitchens for modern homes.";
+    "Discover Kohinoor Modular Kitchen: 18+ years of experience and 6000+ kitchens delivered across Delhi NCR, creating premium modular kitchens for modern homes.";
 const pageUrl = `${SITE.url}/about/`;
 const socialImages = [
     {

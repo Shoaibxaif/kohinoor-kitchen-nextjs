@@ -11,7 +11,7 @@ import tvPanelImage from "@/assets/images/tv-panel/hero.jpg";
 import { furnitureFaqs } from "@/data/furnitureFaq";
 import { SITE } from "@/constants/siteConfig";
 
-const pageTitle = "Custom Modern TV Panels in Delhi NCR";
+const pageTitle = "Custom Modern TV Panels Delhi NCR";
 const pageDescription =
     "Discover custom TV panels in Delhi NCR with sleek design, hidden storage, and premium craftsmanship for modern interiors.";
 const pageUrl = `${SITE.url}/tv-panels/`;

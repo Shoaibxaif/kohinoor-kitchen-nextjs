@@ -23,7 +23,7 @@ export default function ContactHero() {
       }
       description="Whether you're renovating your kitchen or building a new home in Delhi NCR, our modular kitchen experts are here to help. With 18+ years of experience and 6000+ kitchens delivered, we create custom modular kitchens tailored to your lifestyle and space."
       image={heroImage}
-      imageAlt="Contact Kohinoor Kitchens"
+      imageAlt="Contact Kohinoor Modular Kitchen"
       primaryAction={{
         label: "Book a Free Design Consultation",
         scrollTarget: "contact-form",
