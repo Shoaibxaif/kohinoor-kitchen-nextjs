@@ -8,10 +8,16 @@ import GallerySection from "@/components/page-layout/GallerySection";
 import FAQSection from "@/components/page-layout/FAQSection";
 
 import CTA from "@/components/home/CTASection";
+import StructuredData from "@/components/common/StructuredData";
 
 import bedImage from "@/assets/images/beds/hero.jpg";
 import { furnitureFaqs } from "@/data/furnitureFaq";
 import { SITE } from "@/constants/siteConfig";
+import {
+    buildBreadcrumbSchema,
+    buildFaqSchema,
+    buildServiceSchema,
+} from "@/lib/schema";
 
 const pageTitle = "Custom Storage Beds in Delhi NCR";
 const pageDescription =
@@ -61,6 +67,21 @@ export default function BedPage() {
 
     return (
         <>
+            <StructuredData
+                data={buildServiceSchema({
+                    name: "Custom Hydraulic & Wooden Storage Beds in Delhi NCR",
+                    serviceType: "Custom Bed Design, Manufacturing & Installation",
+                    description: pageDescription,
+                    url: pageUrl,
+                })}
+            />
+            <StructuredData
+                data={buildBreadcrumbSchema([
+                    { name: "Home", url: `${SITE.url}/` },
+                    { name: "Beds", url: pageUrl },
+                ])}
+            />
+            <StructuredData data={buildFaqSchema(furnitureFaqs.beds, pageUrl)} />
             <LayoutHero {...hero} />
 
             <AboutSection

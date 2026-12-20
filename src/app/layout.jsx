@@ -3,6 +3,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppChatButton from "@/components/common/WhatsAppChatButton";
 import { SITE } from "@/constants/siteConfig";
+import { buildRootGraphSchema } from "@/lib/schema";
 import { DM_Sans, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 
@@ -100,58 +101,7 @@ export default function RootLayout({ children }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              "@id": SITE.url,
-              name: SITE.name,
-              alternateName: "Kohinoor Kitchens",
-              url: SITE.url,
-              telephone: SITE.phone,
-              email: SITE.email,
-              logo: `${SITE.url}/logo.png`,
-              image: `${SITE.url}/og-image.jpg`,
-              description:
-                "Kohinoor Modular Kitchen designs premium modular kitchens and custom furniture for modern homes across Delhi NCR.",
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "G-396, Shaheed Nagar",
-                addressLocality: "Ghaziabad",
-                addressRegion: "Uttar Pradesh",
-                postalCode: "201006",
-                addressCountry: "IN",
-              },
-              geo: {
-                "@type": "GeoCoordinates",
-                latitude: 28.67761,
-                longitude: 77.33542,
-              },
-              openingHoursSpecification: [
-                {
-                  "@type": "OpeningHoursSpecification",
-                  dayOfWeek: [
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday",
-                    "Saturday",
-                  ],
-                  opens: "10:00",
-                  closes: "19:00",
-                },
-              ],
-              priceRange: "₹₹",
-              sameAs: [SITE.mapUrl, ...Object.values(SITE.social)],
-              areaServed: ["Delhi", "Noida", "Gurugram", "Ghaziabad", "Faridabad"],
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "4.9",
-                reviewCount: "120",
-                bestRating: "5",
-                worstRating: "1",
-              },
-            }),
+            __html: JSON.stringify(buildRootGraphSchema()),
           }}
         />
       </body>

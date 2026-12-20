@@ -15,6 +15,8 @@
 - **Warranty:** 1-Year Service Warranty & 7-Year Hardware Warranty (subject to brand/project terms)
 - **Quotations:** Free site measurement and itemized custom quotations tailored to layout, board material, shutter finish, hardware, and storage accessories
 
+- **Full Technical Reference:** https://www.kohinoorinterior.in/llms-full.txt (complete material specs, layout/furniture dimension tables, hardware tiers, and FAQs)
+
 ## Materials, Finishes & Hardware
 - **Core Materials:** HDHMR boards, BWP (Boiling Water Proof) / Marine Plywood, MDF Board
 - **Finishes:** Acrylic, Matte Laminate, PU finishes
@@ -23,7 +25,7 @@
 
 ## Core Pages
 - [Home](https://www.kohinoorinterior.in/): Overview of modular kitchen designs, layouts, furniture collections, client reviews, and FAQs for Delhi NCR homes.
-- [Modular Kitchens](https://www.kohinoorinterior.in/modular-kitchen/): Complete guide to custom modular kitchen design, materials, finishes, accessories, pricing FAQs, and installation.
+- [Modular Kitchens](https://www.kohinoorinterior.in/modular-kitchen/): Complete guide to custom modular kitchen design, materials, finishes, accessories, cost-factor FAQs, and installation.
 - [Projects](https://www.kohinoorinterior.in/projects/): Portfolio of completed modular kitchen and interior installations across Delhi NCR.
 - [About](https://www.kohinoorinterior.in/about/): Company story, 18+ years of experience, manufacturing standards, and service approach.
 - [Contact](https://www.kohinoorinterior.in/contact/): Showroom location, phone, email, and free design consultation booking.

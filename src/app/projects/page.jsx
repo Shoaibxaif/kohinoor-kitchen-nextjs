@@ -7,6 +7,12 @@ import ProjectFAQ from "@/components/projects/ProjectFAQ";
 import CTA from "@/components/home/CTASection";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
+import { projectFaq } from "@/data/projectFaq";
+import {
+    buildBreadcrumbSchema,
+    buildFaqSchema,
+    buildWebPageSchema,
+} from "@/lib/schema";
 
 const pageTitle = "Kitchen & Interior Projects NCR";
 const pageDescription =
@@ -45,18 +51,23 @@ export const metadata = {
 };
 
 export default function ProjectsPage() {
-    const breadcrumbSchema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
-            { "@type": "ListItem", position: 2, name: "Projects", item: pageUrl },
-        ],
-    };
+    const pageSchema = buildWebPageSchema({
+        type: "CollectionPage",
+        name: pageTitle,
+        description: pageDescription,
+        url: pageUrl,
+    });
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "Projects", url: pageUrl },
+    ]);
+    const faqSchema = buildFaqSchema(projectFaq.items, pageUrl);
 
     return (
         <>
+            <StructuredData data={pageSchema} />
             <StructuredData data={breadcrumbSchema} />
+            <StructuredData data={faqSchema} />
             <HeroSection />
             <ProjectsInteractive />
             <ProjectStats />

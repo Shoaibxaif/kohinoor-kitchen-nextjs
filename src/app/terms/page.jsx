@@ -1,6 +1,8 @@
 import Container from "@/components/common/Container";
 import SectionHeading from "@/components/common/SectionHeading";
+import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
+import { buildBreadcrumbSchema, buildWebPageSchema } from "@/lib/schema";
 
 const pageTitle = "Terms of Use";
 const pageDescription =
@@ -62,8 +64,22 @@ const termsSections = [
 ];
 
 export default function TermsPage() {
+    const pageSchema = buildWebPageSchema({
+        type: "WebPage",
+        name: pageTitle,
+        description: pageDescription,
+        url: pageUrl,
+    });
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "Terms of Use", url: pageUrl },
+    ]);
+
     return (
-        <section className="bg-cream py-20 lg:py-28">
+        <>
+            <StructuredData data={pageSchema} />
+            <StructuredData data={breadcrumbSchema} />
+            <section className="bg-cream py-20 lg:py-28">
             <Container>
                 <div className="max-w-4xl">
                     <SectionHeading
@@ -120,5 +136,6 @@ export default function TermsPage() {
                 </div>
             </Container>
         </section>
+        </>
     );
 }

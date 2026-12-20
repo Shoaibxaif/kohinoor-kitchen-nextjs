@@ -5,6 +5,7 @@ import FAQ from "@/components/projects/ProjectFAQ";
 import CTA from "@/components/home/CTASection";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
+import { buildBreadcrumbSchema, buildWebPageSchema } from "@/lib/schema";
 
 const pageTitle = "Contact Showroom — Free Quote";
 const pageDescription =
@@ -50,17 +51,20 @@ export const metadata = {
 };
 
 export default function ContactPage() {
-    const breadcrumbSchema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
-            { "@type": "ListItem", position: 2, name: "Contact", item: pageUrl },
-        ],
-    };
+    const pageSchema = buildWebPageSchema({
+        type: "ContactPage",
+        name: pageTitle,
+        description: pageDescription,
+        url: pageUrl,
+    });
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "Contact", url: pageUrl },
+    ]);
 
     return (
         <>
+            <StructuredData data={pageSchema} />
             <StructuredData data={breadcrumbSchema} />
             <HeroSection />
             <ContactOptions />

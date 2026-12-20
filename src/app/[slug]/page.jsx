@@ -1,6 +1,12 @@
 import { notFound } from "next/navigation";
 import { kitchenLayouts } from "@/data/kitchenLayouts";
 import { SITE } from "@/constants/siteConfig";
+import StructuredData from "@/components/common/StructuredData";
+import {
+    buildBreadcrumbSchema,
+    buildFaqSchema,
+    buildServiceSchema,
+} from "@/lib/schema";
 
 import LayoutHero from "@/components/page-layout/LayoutHero";
 import QuickFacts from "@/components/page-layout/QuickFacts";
@@ -97,9 +103,28 @@ export default async function KitchenLayoutPage({ params }) {
 
     const { hero, quickFacts, blueprint, specs, benefits, storage, gallery, faq, related } =
         kitchenLayouts[key];
+    const layoutName = titleMap[slug];
+    const pageUrl = `${SITE.url}/${slug}/`;
+    const serviceDescription = `Explore premium ${layoutName} modular kitchens in Delhi NCR with smart storage, efficient workflow, and luxury finishes for modern homes.`;
 
     return (
         <>
+            <StructuredData
+                data={buildServiceSchema({
+                    name: `${layoutName} Modular Kitchen Design`,
+                    serviceType: `${layoutName} Modular Kitchen Design & Installation`,
+                    description: serviceDescription,
+                    url: pageUrl,
+                })}
+            />
+            <StructuredData
+                data={buildBreadcrumbSchema([
+                    { name: "Home", url: `${SITE.url}/` },
+                    { name: "Modular Kitchens", url: `${SITE.url}/modular-kitchen/` },
+                    { name: `${layoutName} Kitchen`, url: pageUrl },
+                ])}
+            />
+            <StructuredData data={buildFaqSchema(faq.items, pageUrl)} />
             <LayoutHero {...hero} />
             <QuickFacts {...quickFacts} />
             <KitchenBlueprint {...blueprint} />

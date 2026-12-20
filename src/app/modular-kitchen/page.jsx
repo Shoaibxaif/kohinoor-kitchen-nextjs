@@ -13,6 +13,11 @@ import StructuredData from "@/components/common/StructuredData";
 import { ROUTES } from "@/constants/routes";
 import { SITE } from "@/constants/siteConfig";
 import { modularKitchenFaqs } from "@/data/modularKitchenFaq";
+import {
+    buildBreadcrumbSchema,
+    buildFaqSchema,
+    buildServiceSchema,
+} from "@/lib/schema";
 
 const pageTitle = "Modular Kitchen Designs Delhi NCR";
 const pageDescription =
@@ -58,30 +63,23 @@ export const metadata = {
 };
 
 export default function ModularKitchenPage() {
-    const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: modularKitchenFaqs.map((faq) => ({
-            "@type": "Question",
-            name: faq.question,
-            acceptedAnswer: {
-                "@type": "Answer",
-                text: faq.answer,
-            },
-        })),
-    };
+    const serviceSchema = buildServiceSchema({
+        name: pageTitle,
+        serviceType: "Modular Kitchen Design, Manufacturing & Installation",
+        description: pageDescription,
+        url: pageUrl,
+    });
 
-    const breadcrumbSchema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
-            { "@type": "ListItem", position: 2, name: "Modular Kitchens", item: pageUrl },
-        ],
-    };
+    const faqSchema = buildFaqSchema(modularKitchenFaqs, pageUrl);
+
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "Modular Kitchens", url: pageUrl },
+    ]);
 
     return (
         <>
+            <StructuredData data={serviceSchema} />
             <StructuredData data={faqSchema} />
             <StructuredData data={breadcrumbSchema} />
             <PageHero

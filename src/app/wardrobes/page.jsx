@@ -9,8 +9,14 @@ import FAQSection from "@/components/page-layout/FAQSection";
 import wardrobeImage from "@/assets/images/wardrobe/hero.jpg";
 
 import CTA from "@/components/home/CTASection";
+import StructuredData from "@/components/common/StructuredData";
 import { furnitureFaqs } from "@/data/furnitureFaq";
 import { SITE } from "@/constants/siteConfig";
+import {
+    buildBreadcrumbSchema,
+    buildFaqSchema,
+    buildServiceSchema,
+} from "@/lib/schema";
 
 const pageTitle = "Modular Wardrobes Ghaziabad & NCR";
 const pageDescription =
@@ -60,6 +66,21 @@ export default function WardrobePage() {
 
     return (
         <>
+            <StructuredData
+                data={buildServiceSchema({
+                    name: "Custom Modular Wardrobes in Ghaziabad & Delhi NCR",
+                    serviceType: "Modular Wardrobe Design, Manufacturing & Installation",
+                    description: pageDescription,
+                    url: pageUrl,
+                })}
+            />
+            <StructuredData
+                data={buildBreadcrumbSchema([
+                    { name: "Home", url: `${SITE.url}/` },
+                    { name: "Wardrobes", url: pageUrl },
+                ])}
+            />
+            <StructuredData data={buildFaqSchema(furnitureFaqs.wardrobes, pageUrl)} />
             <LayoutHero {...hero} />
 
             <AboutSection

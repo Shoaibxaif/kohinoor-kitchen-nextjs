@@ -10,6 +10,7 @@ import Stats from "@/components/projects/ProjectStats";
 import FAQ from "@/components/projects/ProjectFAQ";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
+import { buildBreadcrumbSchema, buildWebPageSchema } from "@/lib/schema";
 
 const pageTitle = "About Us — Delhi NCR Showroom";
 const pageDescription =
@@ -55,17 +56,20 @@ export const metadata = {
 };
 
 export default function AboutPage() {
-    const breadcrumbSchema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
-            { "@type": "ListItem", position: 2, name: "About", item: pageUrl },
-        ],
-    };
+    const pageSchema = buildWebPageSchema({
+        type: "AboutPage",
+        name: pageTitle,
+        description: pageDescription,
+        url: pageUrl,
+    });
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "About", url: pageUrl },
+    ]);
 
     return (
         <>
+            <StructuredData data={pageSchema} />
             <StructuredData data={breadcrumbSchema} />
             <HeroSection />
             <OurStory />

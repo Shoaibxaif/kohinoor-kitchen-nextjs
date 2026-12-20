@@ -11,6 +11,8 @@ import CTASection from "@/components/home/CTASection";
 import HomeFAQ from "@/components/home/HomeFAQ";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
+import { homeFaqs } from "@/data/homeFaq";
+import { buildFaqSchema, buildWebPageSchema } from "@/lib/schema";
 
 const title = "Modular Kitchen & Furniture Delhi NCR | Kohinoor Modular Kitchen";
 const description = "Explore modular kitchen designs in Delhi NCR with Kohinoor Modular Kitchen. Discover custom layouts, smart storage and finishes for your home.";
@@ -75,17 +77,15 @@ export const metadata = {
 export default function HomePage() {
   return (
     <>
-      <StructuredData data={{
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": `${SITE.url}/#webpage`,
-        url: `${SITE.url}/`,
-        name: title,
-        description,
-        inLanguage: "en-IN",
-        about: { "@id": SITE.url },
-        publisher: { "@id": SITE.url },
-      }} />
+      <StructuredData
+        data={buildWebPageSchema({
+          type: "WebPage",
+          name: title,
+          description,
+          url: pageUrl,
+        })}
+      />
+      <StructuredData data={buildFaqSchema(homeFaqs, pageUrl)} />
       <Hero />
       <MarqueeBar />
       <KitchenCategories />
