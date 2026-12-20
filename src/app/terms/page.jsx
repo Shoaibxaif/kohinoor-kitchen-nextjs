@@ -1,5 +1,44 @@
 import Container from "@/components/common/Container";
 import SectionHeading from "@/components/common/SectionHeading";
+import StructuredData from "@/components/common/StructuredData";
+import { SITE } from "@/constants/siteConfig";
+import { buildBreadcrumbSchema, buildWebPageSchema } from "@/lib/schema";
+
+const pageTitle = "Terms of Use";
+const pageDescription =
+    "Review the terms and conditions governing website usage, consultation enquiries, intellectual property, and project estimates at Kohinoor Modular Kitchen.";
+const pageUrl = `${SITE.url}/terms/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
+
+export const metadata = {
+    title: pageTitle,
+    description: pageDescription,
+    alternates: {
+        canonical: pageUrl,
+    },
+    openGraph: {
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        url: pageUrl,
+        siteName: SITE.name,
+        type: "website",
+        locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
+    },
+};
 
 const termsSections = [
     {
@@ -15,7 +54,7 @@ const termsSections = [
     {
         title: "Property & Content",
         content:
-            "All content on this website, including text, images, graphics, branding, design concepts, and service information, remains the property of Kohinoor Kitchens unless otherwise noted. Reproduction or use without permission is not allowed.",
+            "All content on this website, including text, images, graphics, branding, design concepts, and service information, remains the property of Kohinoor Modular Kitchen unless otherwise noted. Reproduction or use without permission is not allowed.",
     },
     {
         title: "Disclaimer",
@@ -25,11 +64,26 @@ const termsSections = [
 ];
 
 export default function TermsPage() {
+    const pageSchema = buildWebPageSchema({
+        type: "WebPage",
+        name: pageTitle,
+        description: pageDescription,
+        url: pageUrl,
+    });
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "Terms of Use", url: pageUrl },
+    ]);
+
     return (
-        <section className="bg-cream py-20 lg:py-28">
+        <>
+            <StructuredData data={pageSchema} />
+            <StructuredData data={breadcrumbSchema} />
+            <section className="bg-cream py-20 lg:py-28">
             <Container>
                 <div className="max-w-4xl">
                     <SectionHeading
+                        as="h1"
                         tag="Terms of Use"
                         title="Website"
                         italicWord="Agreement"
@@ -38,7 +92,7 @@ export default function TermsPage() {
 
                 <div className="mt-12 rounded-[2rem] border border-border bg-white p-6 shadow-sm md:p-10 lg:p-12">
                     <p className="max-w-3xl text-lg leading-8 text-mid">
-                        By using Kohinoor Kitchens’ website, you agree to use the site responsibly and understand that all project-related communications are intended to support your interior and furniture enquiry process.
+                        By using Kohinoor Modular Kitchen’s website, you agree to use the site responsibly and understand that all project-related communications are intended to support your interior and furniture enquiry process.
                     </p>
                 </div>
 
@@ -82,5 +136,6 @@ export default function TermsPage() {
                 </div>
             </Container>
         </section>
+        </>
     );
 }

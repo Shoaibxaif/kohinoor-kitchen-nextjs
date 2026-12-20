@@ -85,7 +85,7 @@ function AboutSection() {
                 max-w-xl
               "
                         >
-                            At Kohinoor Kitchens, we believe a kitchen is more than a
+                            At Kohinoor Modular Kitchen, we believe a kitchen is more than a
                             workspace - it&apos;s the heart of every home. As a
                             Ghaziabad-based modular kitchen and interior specialist
                             serving homeowners across Delhi NCR, we design{" "}
@@ -112,7 +112,7 @@ function AboutSection() {
                         </p>
 
                         <p className="mt-6 leading-8 text-white/75">
-                            Meet the Kohinoor Kitchens team at {SITE.address.join(", ")}.{" "}
+                            Meet the Kohinoor Modular Kitchen team at {SITE.address.join(", ")}.{" "}
                             <Link href={ROUTES.CONTACT} className="underline underline-offset-4 hover:text-white">
                                 Contact our team to discuss your home
                             </Link>.

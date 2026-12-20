@@ -1,6 +1,6 @@
 import { SITE } from "@/constants/siteConfig";
 
-const message = "Hello Kohinoor Kitchens, I would like to know more about your modular kitchen and furniture services.";
+const message = "Hello Kohinoor Modular Kitchen, I would like to know more about your modular kitchen and furniture services.";
 
 export default function WhatsAppChatButton() {
   const phoneNumber = SITE.phone.replace(/\D/g, "");
@@ -11,7 +11,7 @@ export default function WhatsAppChatButton() {
       href={chatUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Kohinoor Kitchens on WhatsApp"
+      aria-label="Chat with Kohinoor Modular Kitchen on WhatsApp"
       className="fixed bottom-5 right-5 z-50 grid size-14 place-items-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform duration-200 hover:scale-110 focus-visible:outline-dark sm:bottom-6 sm:right-6"
     >
       <svg

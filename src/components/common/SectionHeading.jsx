@@ -3,6 +3,7 @@ const SectionHeading = ({
   tag,
   title,
   italicWord,
+  as: HeadingTag = "h2",
 }) => {
   return (
     <div>
@@ -10,12 +11,12 @@ const SectionHeading = ({
         {tag}
       </p>
 
-      <h2
+      <HeadingTag
         id={id}
         className="font-serif text-4xl md:text-5xl leading-tight text-dark"
       >
         {title} <em>{italicWord}</em>
-      </h2>
+      </HeadingTag>
     </div>
   );
 };

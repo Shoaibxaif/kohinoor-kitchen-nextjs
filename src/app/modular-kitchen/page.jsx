@@ -3,6 +3,7 @@ import heroImage from "@/assets/images/hero-kitchen.jpg";
 import WhyKohinoor from "@/components/modular-kitchen/WhyKohinoor";
 import KitchenLayouts from "@/components/modular-kitchen/KitchenLayouts";
 import MaterialOptions from "@/components/modular-kitchen/MaterialOptions";
+import ComparisonTables from "@/components/modular-kitchen/ComparisonTables";
 import Accessories from "@/components/modular-kitchen/Accessories";
 import FeaturedProjects from "@/components/home/FeaturedProjects";
 import Testimonials from "@/components/common/Testimonials";
@@ -10,11 +11,30 @@ import FAQ from "@/components/modular-kitchen/FAQ";
 import CTASection from "@/components/home/CTASection";
 import StructuredData from "@/components/common/StructuredData";
 import { ROUTES } from "@/constants/routes";
+import { SITE } from "@/constants/siteConfig";
+import { modularKitchenFaqs } from "@/data/modularKitchenFaq";
+import {
+    buildBreadcrumbSchema,
+    buildFaqSchema,
+    buildServiceSchema,
+} from "@/lib/schema";
+
+const pageTitle = "Modular Kitchen Designs Delhi NCR";
+const pageDescription =
+    "Custom modular kitchen design and installation with smart storage, premium materials, and expert craftsmanship for modern homes in Delhi NCR.";
+const pageUrl = `${SITE.url}/modular-kitchen/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
 
 export const metadata = {
-    title: "Premium Modular Kitchens in Delhi NCR | Kohinoor Kitchens",
-    description:
-        "Custom modular kitchen design and installation with smart storage, premium materials, and expert craftsmanship for modern homes in Delhi NCR.",
+    title: pageTitle,
+    description: pageDescription,
     keywords: [
         "modular kitchens delhi",
         "modular kitchen designers",
@@ -22,43 +42,44 @@ export const metadata = {
         "kitchen storage solutions",
         "premium modular kitchens",
     ],
+    alternates: {
+        canonical: pageUrl,
+    },
+    openGraph: {
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        url: pageUrl,
+        siteName: SITE.name,
+        type: "website",
+        locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
+    },
 };
 
 export default function ModularKitchenPage() {
-    const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: [
-            {
-                "@type": "Question",
-                name: "How much does a modular kitchen cost in Delhi NCR?",
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Costs vary based on kitchen size, materials, finish, accessories, and hardware brands. Our premium modular kitchens in Delhi NCR typically start from ₹1.5 lakh, with tailored quotations after a detailed design consultation.",
-                },
-            },
-            {
-                "@type": "Question",
-                name: "Which material is best for a modular kitchen?",
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "HDHMR board and marine plywood are top choices for modular kitchen cabinets due to their moisture resistance, strength, and long-term durability.",
-                },
-            },
-        ],
-    };
+    const serviceSchema = buildServiceSchema({
+        name: pageTitle,
+        serviceType: "Modular Kitchen Design, Manufacturing & Installation",
+        description: pageDescription,
+        url: pageUrl,
+    });
 
-    const breadcrumbSchema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kohinoorinterior.in/" },
-            { "@type": "ListItem", position: 2, name: "Modular Kitchens", item: "https://www.kohinoorinterior.in/modular-kitchen" },
-        ],
-    };
+    const faqSchema = buildFaqSchema(modularKitchenFaqs, pageUrl);
+
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "Modular Kitchens", url: pageUrl },
+    ]);
 
     return (
         <>
+            <StructuredData data={serviceSchema} />
             <StructuredData data={faqSchema} />
             <StructuredData data={breadcrumbSchema} />
             <PageHero
@@ -78,6 +99,7 @@ export default function ModularKitchenPage() {
             <WhyKohinoor />
             <KitchenLayouts />
             <MaterialOptions />
+            <ComparisonTables />
             <Accessories />
             <FeaturedProjects />
             <Testimonials />

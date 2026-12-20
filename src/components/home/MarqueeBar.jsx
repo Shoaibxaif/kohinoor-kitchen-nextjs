@@ -1,7 +1,7 @@
 const items = [
     "Custom Modular Kitchens",
     "Premium Hardware",
-    "1-Year Warranty",
+    "1-Yr Service & 7-Yr Hardware Warranty",
     "Free Design Consultation",
     "Made For Delhi Homes",
     "Expert Installation",

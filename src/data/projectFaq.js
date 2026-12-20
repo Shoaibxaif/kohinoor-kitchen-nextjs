@@ -9,7 +9,7 @@ export const projectFaq = {
     {
       question: "How long does it take to complete a modular kitchen project?",
       answer:
-        "Most modular kitchen projects are completed within 3 to 6 weeks, depending on the design complexity, material selection, and site readiness.",
+        "Most modular kitchen projects are completed within 3 to 4 weeks from final design approval, covering factory manufacturing, delivery, and on-site installation.",
     },
     {
       question: "Can I customize every aspect of my kitchen?",
@@ -24,17 +24,17 @@ export const projectFaq = {
     {
       question: "Do you undertake projects outside Delhi NCR?",
       answer:
-        "Yes. We design and install modular kitchens across India. Contact our team to confirm service availability in your location.",
+        "Primary service across Delhi NCR (Delhi, Noida, Gurugram, Ghaziabad, and Faridabad), with select turnkey projects outside NCR available on consultation. Contact our team with your location to confirm availability.",
     },
     {
       question: "What warranty do you provide?",
       answer:
-        "Our kitchens are built using premium materials and branded hardware backed by manufacturer warranties. Warranty coverage varies depending on the selected products.",
+        "Every modular kitchen includes a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
     },
     {
       question: "How do I get a quotation for my kitchen?",
       answer:
-        "Simply schedule a free consultation. After understanding your requirements and measuring the space, we'll provide a detailed customized quotation.",
+        "Simply schedule a free consultation and site measurement. We prepare an itemized quotation based on your layout and running feet, carcass board, shutter finish, branded hardware, and storage accessories.",
     },
   ],
 };

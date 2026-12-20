@@ -61,7 +61,7 @@ function Expertise() {
                     <div className="relative h-[700px]">
                         <Image
                             src={expertiseImage}
-                            alt="Kohinoor Kitchens Expertise"
+                            alt="Kohinoor Modular Kitchen Expertise"
                             fill
                             sizes="(min-width: 1024px) 50vw, 100vw"
                             className="rounded-sm object-cover"

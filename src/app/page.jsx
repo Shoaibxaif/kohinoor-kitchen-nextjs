@@ -11,15 +11,17 @@ import CTASection from "@/components/home/CTASection";
 import HomeFAQ from "@/components/home/HomeFAQ";
 import StructuredData from "@/components/common/StructuredData";
 import { SITE } from "@/constants/siteConfig";
-import socialImage from "@/assets/images/hero-kitchen.jpg";
+import { homeFaqs } from "@/data/homeFaq";
+import { buildFaqSchema, buildWebPageSchema } from "@/lib/schema";
 
-const title = "Modular Kitchen Designs in Delhi NCR | Kohinoor Kitchens";
-const description = "Explore modular kitchen designs in Delhi NCR with Kohinoor Kitchens. Discover custom layouts, smart storage and finishes for your home.";
+const title = "Modular Kitchen & Furniture Delhi NCR | Kohinoor Modular Kitchen";
+const description = "Explore modular kitchen designs in Delhi NCR with Kohinoor Modular Kitchen. Discover custom layouts, smart storage and finishes for your home.";
+const pageUrl = `${SITE.url}/`;
 const socialImages = [{
-  url: socialImage.src,
-  width: socialImage.width,
-  height: socialImage.height,
-  alt: "Modular kitchen design by Kohinoor Kitchens",
+  url: `${SITE.url}/og-image.jpg`,
+  width: 1200,
+  height: 630,
+  alt: "Modular kitchen design by Kohinoor Modular Kitchen",
 }];
 
 export const metadata = {
@@ -52,10 +54,13 @@ export const metadata = {
     "kitchen renovation Delhi NCR",
     "interior design services Delhi NCR"
   ],
+  alternates: {
+    canonical: pageUrl,
+  },
   openGraph: {
     title,
     description,
-    url: SITE.url,
+    url: pageUrl,
     siteName: SITE.name,
     images: socialImages,
     type: "website",
@@ -72,17 +77,15 @@ export const metadata = {
 export default function HomePage() {
   return (
     <>
-      <StructuredData data={{
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": `${SITE.url}/#webpage`,
-        url: `${SITE.url}/`,
-        name: title,
-        description,
-        inLanguage: "en-IN",
-        about: { "@id": SITE.url },
-        publisher: { "@id": SITE.url },
-      }} />
+      <StructuredData
+        data={buildWebPageSchema({
+          type: "WebPage",
+          name: title,
+          description,
+          url: pageUrl,
+        })}
+      />
+      <StructuredData data={buildFaqSchema(homeFaqs, pageUrl)} />
       <Hero />
       <MarqueeBar />
       <KitchenCategories />

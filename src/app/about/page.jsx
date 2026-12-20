@@ -9,11 +9,25 @@ import QualityPromise from "@/components/about/QualityPromise";
 import Stats from "@/components/projects/ProjectStats";
 import FAQ from "@/components/projects/ProjectFAQ";
 import StructuredData from "@/components/common/StructuredData";
+import { SITE } from "@/constants/siteConfig";
+import { buildBreadcrumbSchema, buildWebPageSchema } from "@/lib/schema";
+
+const pageTitle = "About Us — Delhi NCR Showroom";
+const pageDescription =
+    "Discover Kohinoor Modular Kitchen: 18+ years of experience and 6000+ kitchens delivered across Delhi NCR, creating premium modular kitchens for modern homes.";
+const pageUrl = `${SITE.url}/about/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
 
 export const metadata = {
-    title: "About Kohinoor Kitchens | Modular Kitchen Experts in Delhi NCR",
-    description:
-        "Discover Kohinoor Kitchens: 18+ years of experience and 6000+ kitchens delivered across Delhi NCR, creating premium modular kitchens for modern homes.",
+    title: pageTitle,
+    description: pageDescription,
     keywords: [
         "about kohinoor kitchens",
         "modular kitchen experts",
@@ -21,20 +35,41 @@ export const metadata = {
         "premium modular kitchens",
         "custom kitchen installation",
     ],
+    alternates: {
+        canonical: pageUrl,
+    },
+    openGraph: {
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        url: pageUrl,
+        siteName: SITE.name,
+        type: "website",
+        locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
+    },
 };
 
 export default function AboutPage() {
-    const breadcrumbSchema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kohinoorinterior.in/" },
-            { "@type": "ListItem", position: 2, name: "About", item: "https://www.kohinoorinterior.in/about" },
-        ],
-    };
+    const pageSchema = buildWebPageSchema({
+        type: "AboutPage",
+        name: pageTitle,
+        description: pageDescription,
+        url: pageUrl,
+    });
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "About", url: pageUrl },
+    ]);
 
     return (
         <>
+            <StructuredData data={pageSchema} />
             <StructuredData data={breadcrumbSchema} />
             <HeroSection />
             <OurStory />
@@ -45,7 +80,17 @@ export default function AboutPage() {
             <QualityPromise />
             <Stats />
             <FAQ />
-            <CTA />
+            <CTA
+                tag="Start Your Project"
+                title={
+                    <>
+                        Ready To Transform
+                        <br />
+                        Your Home Interiors?
+                    </>
+                }
+                description="Connect with our Ghaziabad-based team to plan factory-manufactured modular kitchens, wardrobes, and custom furniture tailored to your home across Delhi NCR."
+            />
         </>
     );
 }

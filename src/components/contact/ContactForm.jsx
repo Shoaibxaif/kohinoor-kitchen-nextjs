@@ -281,9 +281,10 @@ function ContactForm() {
                     rel="noopener noreferrer"
                     className="hover:underline"
                   >
-                    {SITE.address.map((line) => (
+                    {SITE.address.map((line, index) => (
                       <span key={line} className="block">
                         {line}
+                        {index < SITE.address.length - 1 ? ", " : ""}
                       </span>
                     ))}
                   </a>

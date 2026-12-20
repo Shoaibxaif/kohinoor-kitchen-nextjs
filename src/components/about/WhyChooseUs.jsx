@@ -58,7 +58,7 @@ function WhyChooseUs() {
           <div className="lg:sticky lg:top-28 h-fit">
             <SectionHeading
               align="left"
-              tag="Why Choose Kohinoor Kitchens"
+              tag="Why Choose Kohinoor Modular Kitchen"
               title="Luxury Modular Kitchens"
               italicWord="Built Around You"
             />

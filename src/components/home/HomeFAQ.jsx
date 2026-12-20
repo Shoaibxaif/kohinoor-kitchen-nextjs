@@ -2,33 +2,7 @@ import Link from "next/link";
 import Container from "@/components/common/Container";
 import SectionHeading from "@/components/common/SectionHeading";
 import { ROUTES } from "@/constants/routes";
-
-const faqs = [
-  {
-    question: "What is a modular kitchen?",
-    answer: "A modular kitchen is a kitchen built from cabinet units arranged to fit your space. These units combine worktops, drawers, shelves and appliance storage in layouts such as L-shaped, U-shaped, parallel, straight or island kitchens.",
-  },
-  {
-    question: "How much does a modular kitchen cost in Delhi NCR?",
-    answer: "The cost depends on your kitchen dimensions, layout, cabinet materials, shutter finishes, hardware and accessories. Kohinoor Kitchens prepares a tailored quote after discussing your requirements. Share your measurements and preferred layout to start planning your budget.",
-  },
-  {
-    question: "How should I plan my kitchen installation timeline?",
-    answer: "Plan for consultation, measurements, design approval, manufacturing and installation. Ask our team to confirm the schedule for your specific scope before arranging other renovation work; material choices and site readiness should be discussed during planning.",
-  },
-  {
-    question: "Which materials and finishes can I choose?",
-    answer: "Our kitchen range includes plywood and HDHMR cabinet options, along with finishes such as acrylic and matte surfaces. Discuss moisture exposure, maintenance, appearance and budget with our team to select the combination for your kitchen.",
-  },
-  {
-    question: "Which areas does Kohinoor Kitchens serve?",
-    answer: "Kohinoor Kitchens is based in Ghaziabad and serves homeowners across Delhi NCR, including Delhi, Noida, Gurugram, Ghaziabad and Faridabad. Contact our team with your project location to discuss a consultation.",
-  },
-  {
-    question: "Can I plan wardrobes and furniture alongside my kitchen?",
-    answer: "Yes. Alongside modular kitchens, Kohinoor Kitchens offers custom wardrobes, beds, sofas, TV panels and dining furniture. You can discuss these together when planning storage and finishes for your home.",
-  },
-];
+import { homeFaqs as faqs } from "@/data/homeFaq";
 
 export default function HomeFAQ() {
   return (

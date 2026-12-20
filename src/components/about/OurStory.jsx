@@ -63,7 +63,7 @@ function OurStory() {
                         />
 
                         <p className="mt-8 text-lg leading-8 text-muted">
-                            At Kohinoor Kitchens, we believe a kitchen is more than just a
+                            At Kohinoor Modular Kitchen, we believe a kitchen is more than just a
                             place to cook—it&apos;s the heart of every home. With 18+ years of
                             experience and 6000+ kitchens delivered, we design modular kitchen
                             solutions that support daily living while elevating the look and

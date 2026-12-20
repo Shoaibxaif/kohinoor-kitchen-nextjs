@@ -1,5 +1,44 @@
 import Container from "@/components/common/Container";
 import SectionHeading from "@/components/common/SectionHeading";
+import StructuredData from "@/components/common/StructuredData";
+import { SITE } from "@/constants/siteConfig";
+import { buildBreadcrumbSchema, buildWebPageSchema } from "@/lib/schema";
+
+const pageTitle = "Privacy Policy";
+const pageDescription =
+    "Read how Kohinoor Modular Kitchen collects, uses, and protects your enquiry details and analytics data for consultation and interior design services.";
+const pageUrl = `${SITE.url}/privacy/`;
+const socialImages = [
+    {
+        url: `${SITE.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: `${SITE.name} — ${pageTitle}`,
+    },
+];
+
+export const metadata = {
+    title: pageTitle,
+    description: pageDescription,
+    alternates: {
+        canonical: pageUrl,
+    },
+    openGraph: {
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        url: pageUrl,
+        siteName: SITE.name,
+        type: "website",
+        locale: "en_IN",
+        images: socialImages,
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: `${pageTitle} | ${SITE.name}`,
+        description: pageDescription,
+        images: socialImages,
+    },
+};
 
 const policySections = [
     {
@@ -25,11 +64,26 @@ const policySections = [
 ];
 
 export default function PrivacyPage() {
+    const pageSchema = buildWebPageSchema({
+        type: "WebPage",
+        name: pageTitle,
+        description: pageDescription,
+        url: pageUrl,
+    });
+    const breadcrumbSchema = buildBreadcrumbSchema([
+        { name: "Home", url: `${SITE.url}/` },
+        { name: "Privacy Policy", url: pageUrl },
+    ]);
+
     return (
-        <section className="bg-cream py-20 lg:py-28">
+        <>
+            <StructuredData data={pageSchema} />
+            <StructuredData data={breadcrumbSchema} />
+            <section className="bg-cream py-20 lg:py-28">
             <Container>
                 <div className="max-w-4xl">
                     <SectionHeading
+                        as="h1"
                         tag="Privacy Policy"
                         title="Your Data"
                         italicWord="Matters"
@@ -38,7 +92,7 @@ export default function PrivacyPage() {
 
                 <div className="mt-12 rounded-[2rem] border border-border bg-white p-6 shadow-sm md:p-10 lg:p-12">
                     <p className="max-w-3xl text-lg leading-8 text-mid">
-                        At Kohinoor Kitchens, we respect your privacy and are committed to protecting the information you share with us.
+                        At Kohinoor Modular Kitchen, we respect your privacy and are committed to protecting the information you share with us.
                         We use your details responsibly to provide a smooth consultation and project experience.
                     </p>
                 </div>
@@ -83,5 +137,6 @@ export default function PrivacyPage() {
                 </div>
             </Container>
         </section>
+        </>
     );
 }
