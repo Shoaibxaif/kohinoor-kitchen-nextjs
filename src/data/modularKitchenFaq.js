@@ -1,32 +1,32 @@
 export const modularKitchenFaqs = [
     {
-        question: "How much does a modular kitchen cost in Delhi NCR?",
+        question: "How is modular kitchen cost calculated in Delhi NCR?",
         answer:
-            "Modular kitchen cost depends on five key factors: layout and running feet, carcass board (such as HDHMR or BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Book a free site measurement to receive a detailed, itemized quotation tailored to your kitchen.",
+            "Every kitchen is quoted individually based on five factors: layout and running feet, carcass board (HDHMR vs. BWP IS:710 marine plywood), shutter finish (laminate, acrylic, or PU paint), hardware tier (Ebco, Ozone, and Korraline vs. Blum, Hafele, and Hettich), and internal storage accessories. Book a free site measurement for a detailed, itemized quotation.",
     },
     {
-        question: "Which material is best for a modular kitchen?",
+        question: "HDHMR vs. BWP IS:710 plywood: which is better for Indian cooking?",
         answer:
-            "For superior longevity and performance, we recommend HDHMR boards and BWP (Boiling Water Proof) grade plywood. These premium materials are specifically engineered to offer exceptional moisture resistance and structural integrity, making them the gold standard for high-quality modular kitchen cabinetry.",
+            "Both perform exceptionally well in Indian kitchens. BWP (Boiling Water Proof) IS:710 marine plywood offers maximum water resistance and screw-holding strength for wet under-sink zones and heavy cookware bases, while HDHMR delivers a dense, smooth, moisture-resistant core ideal for dry base drawers, wall cabinets, and routed shutters. Many homes combine BWP plywood in wet zones with HDHMR across dry cabinetry.",
     },
     {
-        question: "How long does modular kitchen installation take?",
+        question: "How long does modular kitchen manufacturing and installation take?",
         answer:
-            "Once the final design is approved, we typically complete the project within 3 to 4 weeks, covering factory manufacturing, delivery, and expert on-site installation.",
+            "Once your final 3D design and material selections are approved, Kohinoor Modular Kitchen completes factory manufacturing, delivery, and expert on-site installation within 3–4 weeks.",
     },
     {
-        question: "Do you offer free design consultation for modular kitchens?",
+        question: "Which hardware brands are available in your modular kitchens?",
         answer:
-            "Yes. We provide a complimentary design consultation and site visit to better understand your space, cooking habits, and design preferences. This service is included as part of your final project order.",
+            "We integrate industry-leading hardware across two tiers: reliable everyday fittings from Ebco, Ozone, and Korraline, and premium German soft-close channels, lift-ups, and corner mechanisms from Hafele, Hettich, and Blum.",
     },
     {
-        question: "Which hardware brands do you use in your kitchens?",
+        question: "What warranty do Kohinoor modular kitchens include?",
         answer:
-            "To guarantee effortless functionality and enduring quality, we integrate top-tier hardware from industry-leading brands, including Hafele, Hettich, Blum, Ebco, Ozone, and Korraline.",
+            "Every modular kitchen includes a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
     },
     {
-        question: "Do Kohinoor modular kitchens come with a warranty?",
+        question: "Do you offer free design consultation and 3D layout planning?",
         answer:
-            "Yes. Every kitchen comes with a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
+            "Yes. We provide a complimentary site measurement, design consultation, and custom 3D layout planning so you can visualize cabinet zones, finishes, and appliance placement before confirming your order.",
     },
 ];

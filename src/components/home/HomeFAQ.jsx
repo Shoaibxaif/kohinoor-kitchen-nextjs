@@ -5,28 +5,28 @@ import { ROUTES } from "@/constants/routes";
 
 const faqs = [
   {
-    question: "What is a modular kitchen?",
-    answer: "A modular kitchen is a kitchen built from cabinet units arranged to fit your space. These units combine worktops, drawers, shelves and appliance storage in layouts such as L-shaped, U-shaped, parallel, straight or island kitchens.",
+    question: "Which modular kitchen layout suits 2BHK and 3BHK flats in Delhi NCR?",
+    answer: "Most Delhi NCR 2BHK and 3BHK builder flats work best with L-shaped kitchens (65–100+ sq.ft open plans) or parallel kitchens (7.5–8.5 ft wide rectangular spaces leading to a utility balcony). Larger 3BHK and villa kitchens can upgrade to U-shaped or island configurations once circulation space allows.",
   },
   {
-    question: "How much does a modular kitchen cost in Delhi NCR?",
-    answer: "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Kohinoor Modular Kitchen provides a free site measurement and itemized quotation after discussing your requirements.",
+    question: "How do I book a consultation at the Ghaziabad showroom?",
+    answer: "Visit Kohinoor Modular Kitchen at G-396, Shaheed Nagar, Near Shaheed Nagar Metro Station (Pillar No. 142), Ghaziabad, Mon–Sat from 10:00 AM to 7:00 PM IST, or call +91 8929120505. You can also book online for a free site measurement and finish walkthrough before finalizing your design.",
   },
   {
-    question: "How should I plan my kitchen installation timeline?",
-    answer: "Most modular kitchen projects are completed within 3 to 4 weeks from final design approval, covering factory manufacturing, delivery, and on-site installation. Confirm site readiness and schedule with our team before coordinating other renovation work.",
+    question: "Which cities and areas does Kohinoor Modular Kitchen cover?",
+    answer: "Our primary service area covers all of Delhi NCR — Delhi, Noida, Gurugram, Ghaziabad, and Faridabad — with factory manufacturing, delivery, and trained installation teams. Select turnkey projects outside NCR can also be scheduled on consultation.",
   },
   {
-    question: "Which materials and finishes can I choose?",
-    answer: "Our kitchen range includes BWP marine plywood and HDHMR cabinet options, along with finishes such as matte laminate, acrylic, and PU surfaces. Discuss moisture exposure, maintenance, appearance, and budget with our team to select the right combination.",
+    question: "Can I bundle wardrobes and custom furniture with my kitchen?",
+    answer: "Yes. Many homeowners order modular kitchens together with matching wardrobes, hydraulic storage beds, custom sofas, TV panels, and dining furniture from one studio. Bundling keeps laminates, wood tones, hardware quality, and installation timelines consistent across rooms.",
   },
   {
-    question: "Which areas does Kohinoor Modular Kitchen serve?",
-    answer: "Kohinoor Modular Kitchen is based in Ghaziabad with primary service across Delhi NCR (Delhi, Noida, Gurugram, Ghaziabad, and Faridabad). Select turnkey projects outside NCR are available on consultation.",
+    question: "What is your typical project timeline and warranty coverage?",
+    answer: "From final design sign-off, kitchen manufacturing, delivery, and on-site installation are completed in 3–4 weeks. Every modular kitchen is backed by a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
   },
   {
-    question: "Can I plan wardrobes and furniture alongside my kitchen?",
-    answer: "Yes. Alongside modular kitchens, Kohinoor Modular Kitchen offers custom wardrobes, beds, sofas, TV panels, and dining furniture. You can discuss these together when planning storage and finishes for your home.",
+    question: "What factors decide the final budget for a custom kitchen?",
+    answer: "Every home receives a custom itemized quote rather than a flat estimate. Five variables drive the total: chosen layout and cabinet running feet, core board (HDHMR vs. BWP marine plywood), outer shutter finish (laminate, acrylic, or PU), hardware tier (Ebco/Ozone/Korraline vs. Hafele/Hettich/Blum), and internal pull-out accessories.",
   },
 ];
 

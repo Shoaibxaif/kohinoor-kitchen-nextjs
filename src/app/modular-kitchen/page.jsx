@@ -3,6 +3,7 @@ import heroImage from "@/assets/images/hero-kitchen.jpg";
 import WhyKohinoor from "@/components/modular-kitchen/WhyKohinoor";
 import KitchenLayouts from "@/components/modular-kitchen/KitchenLayouts";
 import MaterialOptions from "@/components/modular-kitchen/MaterialOptions";
+import ComparisonTables from "@/components/modular-kitchen/ComparisonTables";
 import Accessories from "@/components/modular-kitchen/Accessories";
 import FeaturedProjects from "@/components/home/FeaturedProjects";
 import Testimonials from "@/components/common/Testimonials";
@@ -100,6 +101,7 @@ export default function ModularKitchenPage() {
             <WhyKohinoor />
             <KitchenLayouts />
             <MaterialOptions />
+            <ComparisonTables />
             <Accessories />
             <FeaturedProjects />
             <Testimonials />

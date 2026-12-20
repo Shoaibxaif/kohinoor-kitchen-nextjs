@@ -18,7 +18,7 @@ export const kitchenLayouts = {
       image: kitchenImages.lShaped.hero,
       imageAlt: "Modern L-shaped modular kitchen with corner storage in Delhi NCR",
       buttonText: "Get Free Consultation",
-      buttonLink: "/contact",
+      buttonLink: "/contact/",
     },
 
     quickFacts: {
@@ -90,6 +90,40 @@ export const kitchenLayouts = {
       ],
     },
 
+    specs: {
+      tag: "Technical Specifications",
+      title: "L-Shaped Dimensions &",
+      italicWord: "Ergonomics",
+      description:
+        "Reference clearances and architectural dimensions we use when drafting L-shaped modular kitchens for Delhi NCR apartments and villas.",
+      rows: [
+        {
+          label: "Recommended Area",
+          value: "65–100+ sq.ft",
+          note: "Comfortably fits two adjoining cabinet legs with open floor space in front.",
+        },
+        {
+          label: "Counter Depth",
+          value: "24 in / 600 mm",
+          note: "Standard depth for built-in hobs, sinks, dishwashers, and base drawers.",
+        },
+        {
+          label: "Work Triangle",
+          value: "12–26 ft total",
+          note: "Sum of distances connecting sink, hob, and refrigerator to minimize walking.",
+        },
+        {
+          label: "Blind Corners",
+          value: "1 corner — Magic Corner / Carousel",
+          note: "Pair the single corner junction with a swing-out or rotating mechanism.",
+        },
+        {
+          label: "Ideal For",
+          value: "2BHK/3BHK apartments, villas & open kitchens",
+          note: "Connects cleanly with dining areas or accommodates a future breakfast counter.",
+        },
+      ],
+    },
     intro: {
       tag: "Why L-Shaped",
       title: "Designed For Better",
@@ -210,44 +244,44 @@ export const kitchenLayouts = {
       italicWord: "Solutions",
 
       description:
-        "Every Kohinoor kitchen is equipped with premium storage accessories that maximize space, improve organization, and enhance everyday convenience.",
+        "Targeted hardware for L-shaped layouts makes the single corner junction easy to reach while keeping daily cooking essentials organized along both walls.",
 
       items: [
         {
           title: "Magic Corner",
           image: kitchenImages.storage.magicCorner,
           description:
-            "Transform blind corner cabinets into fully accessible storage with smooth pull-out shelves.",
+            "Swings deep blind-corner trays into the open walkway so heavy pressure cookers and kadhais along the L-junction never go unused.",
         },
         {
           title: "Tall Pantry Unit",
           image: kitchenImages.storage.pantry,
           description:
-            "A spacious vertical pantry that keeps groceries, jars, and dry ingredients neatly organized.",
+            "Anchored at the open end of one L-leg beside the refrigerator to keep bulk staples, pulses, and dry jars in one vertical column.",
         },
         {
           title: "Bottle Pull-Out",
           image: kitchenImages.storage.bottlePullout,
           description:
-            "Store oils, spices, sauces, and condiments in a slim pull-out unit for quick access.",
+            "Slotted right beside the hob along the cooking leg for instant one-hand access to cooking oils, ghee, vinegar, and spice jars.",
         },
         {
           title: "Cutlery Organizer",
           image: kitchenImages.storage.cutlery,
           description:
-            "Custom drawer organizers keep cutlery and kitchen tools neatly arranged.",
+            "Shallow partitioned inserts fitted directly beneath the prep counter so knives, ladles, and daily spoons stay separated from prep splashes.",
         },
         {
           title: "Soft Close Drawers",
           image: kitchenImages.storage.softClose,
           description:
-            "Premium soft-close channels ensure silent, smooth, and long-lasting drawer operation.",
+            "Full-extension damped drawer runs along the longer L-wing prevent slamming and keep stacked steel plates and bowls visible at a glance.",
         },
         {
           title: "Carousel Corner Unit",
           image: kitchenImages.storage.carousel,
           description:
-            "Rotating shelves provide effortless access to cookware stored deep inside corner cabinets.",
+            "D-shaped rotating trays suited to L-shaped base corners, giving effortless 270-degree access to mixers, tiffin boxes, and mixing bowls.",
         },
       ],
     },
@@ -258,26 +292,55 @@ export const kitchenLayouts = {
 
       items: [
         {
-          question: "Is an L-Shaped kitchen suitable for small homes?",
+          question: "How much space is required for an L-shaped modular kitchen?",
           answer:
-            "Yes. It efficiently utilizes corner space while maintaining an open and spacious feel.",
+            "An L-shaped kitchen works well in 65–100+ sq.ft floor areas with two adjoining usable walls, standard 24-inch (600 mm) counter depth, and a total work triangle of 12–26 feet connecting the sink, hob, and refrigerator.",
         },
         {
-          question: "Can I add an island to an L-Shaped kitchen?",
+          question: "Is an L-shaped kitchen ideal for Delhi NCR 2BHK and 3BHK apartments?",
           answer:
-            "Absolutely. If there is sufficient floor space, an island enhances both functionality and aesthetics.",
+            "Yes. It is the most adaptable layout for open-plan 2BHK and 3BHK apartments across Delhi, Noida, Ghaziabad, Gurugram, and Faridabad because it hugs two walls, keeps the centre uncluttered, and opens smoothly toward the dining area.",
         },
         {
-          question: "Which material is best for an L-Shaped modular kitchen?",
+          question: "Should I place the hob or chimney in the corner of an L-shaped kitchen?",
           answer:
-            "HDHMR and Marine Plywood are excellent choices because of their durability and moisture resistance.",
+            "We generally advise keeping the hob and chimney centered on one straight leg rather than diagonally in the corner. Straight placement leaves comfortable elbow room, cleaner chimney ducting, and proper countertop landing space on both sides of the burners.",
         },
         {
-          question: "How much does an L-Shaped kitchen cost?",
+          question: "Which materials perform best for an L-shaped modular kitchen?",
           answer:
-            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
+            "We recommend BWP IS:710 marine plywood around the wet sink zone and calibrated HDHMR for dry base cabinets, drawers, and wall units. Both resist moisture, warping, and daily steam better than standard commercial plywood or raw MDF.",
+        },
+        {
+          question: "What is the delivery timeline and warranty for an L-shaped kitchen?",
+          answer:
+            "Kohinoor Modular Kitchen completes factory manufacturing, delivery, and installation within 3–4 weeks from final design approval. Every project carries a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
+        },
+        {
+          question: "What factors decide the cost of an L-shaped modular kitchen?",
+          answer:
+            "Final investment varies by the length of both L-legs (running feet), core board grade (HDHMR vs. BWP IS:710 plywood), shutter finish (laminate, acrylic, or PU), corner and drawer hardware tier, and internal storage accessories. Book a free site measurement for an itemized quote.",
         },
       ],
+    },
+    related: {
+      alternatives: [
+        {
+          title: "U-Shaped Kitchen",
+          href: "/u-shaped-kitchen/",
+          cue: "you have 100+ sq.ft and three usable walls for maximum storage and multi-cook workspace.",
+        },
+        {
+          title: "Parallel Kitchen",
+          href: "/parallel-kitchen/",
+          cue: "your kitchen is a narrow rectangular room (7.5–8.5 ft wide) leading to a utility balcony.",
+        },
+      ],
+      interior: {
+        title: "Custom Dining Furniture",
+        href: "/dining-furniture/",
+        cue: "Pair your open L-shaped kitchen with a coordinated dining table and seating set.",
+      },
     },
   },
   uShaped: {
@@ -289,7 +352,7 @@ export const kitchenLayouts = {
       image: kitchenImages.uShaped.hero,
       imageAlt: "Spacious U-shaped modular kitchen with three-wall counters in Delhi NCR",
       buttonText: "Get Free Consultation",
-      buttonLink: "/contact",
+      buttonLink: "/contact/",
     },
     quickFacts: {
       tag: "Quick Overview",
@@ -360,6 +423,40 @@ export const kitchenLayouts = {
         },
       ],
     },
+    specs: {
+      tag: "Technical Specifications",
+      title: "U-Shaped Dimensions &",
+      italicWord: "Ergonomics",
+      description:
+        "Clearance benchmarks for three-wall U-shaped kitchens so opposing drawers open freely and two cooks never collide.",
+      rows: [
+        {
+          label: "Recommended Area",
+          value: "100–120+ sq.ft",
+          note: "Gives breathing room across all three connected countertop legs.",
+        },
+        {
+          label: "Min. Width",
+          value: "8 ft min; 10–12 ft ideal for 2 cooks",
+          note: "Maintains comfortable aisle space between the two parallel arms of the U.",
+        },
+        {
+          label: "Counter Depth",
+          value: "24 in / 600 mm",
+          note: "Accommodates built-in appliances, deep undermount sinks, and wide tandem drawers.",
+        },
+        {
+          label: "Blind Corners",
+          value: "2 corners — dual corner solutions",
+          note: "Assign heavy cookware to one corner mechanism and dry appliances to the other.",
+        },
+        {
+          label: "Ideal For",
+          value: "Large families & frequent multi-cook homes",
+          note: "Delivers dedicated wet, prep, and hot zones along three uninterrupted walls.",
+        },
+      ],
+    },
     benefits: {
       tag: "Benefits",
       title: "Why Homeowners",
@@ -405,44 +502,44 @@ export const kitchenLayouts = {
       italicWord: "Solutions",
 
       description:
-        "Every Kohinoor kitchen is equipped with premium storage accessories that maximize space, improve organization, and enhance everyday convenience.",
+        "Three connected walls demand balanced corner hardware and multi-zone organization so large families can cook simultaneously without clutter.",
 
       items: [
         {
-          title: "Magic Corner",
+          title: "Dual Corner Units (Magic Corner / LeMans)",
           image: kitchenImages.storage.magicCorner,
           description:
-            "Transform blind corner cabinets into fully accessible storage with smooth pull-out shelves.",
+            "U-shaped kitchens have two deep corner junctions; pairing pull-out Magic Corner or kidney-shaped LeMans trays eliminates wasted dead space on both ends.",
         },
         {
-          title: "Tall Pantry Unit",
+          title: "Full-Height Pantry Tower",
           image: kitchenImages.storage.pantry,
           description:
-            "A spacious vertical pantry that keeps groceries, jars, and dry ingredients neatly organized.",
+            "Dedicated larder storage on the outer U-arm separates bulk flour drums, cereal dispensers, and backup groceries from active cooking counters.",
         },
         {
-          title: "Bottle Pull-Out",
+          title: "Spice & Oil Pull-Out",
           image: kitchenImages.storage.bottlePullout,
           description:
-            "Store oils, spices, sauces, and condiments in a slim pull-out unit for quick access.",
+            "Mounted on the central cooking arm so two cooks can grab masalas, oils, and sauces without crossing in front of the sink zone.",
         },
         {
-          title: "Cutlery Organizer",
+          title: "Tiered Cutlery & Utensil Drawers",
           image: kitchenImages.storage.cutlery,
           description:
-            "Custom drawer organizers keep cutlery and kitchen tools neatly arranged.",
+            "Wide partitioned trays hold full family dinnerware sets, serving spoons, and baking tools within a single reach of the prep counter.",
         },
         {
-          title: "Soft Close Drawers",
+          title: "Deep Pot & Pan Drawers",
           image: kitchenImages.storage.softClose,
           description:
-            "Premium soft-close channels ensure silent, smooth, and long-lasting drawer operation.",
+            "High-capacity soft-close runners built to carry heavy cast-iron tawas, stockpots, and pressure cookers across three-wall family cooking schedules.",
         },
         {
-          title: "Carousel Corner Unit",
+          title: "Corner Carousel System",
           image: kitchenImages.storage.carousel,
           description:
-            "Rotating shelves provide effortless access to cookware stored deep inside corner cabinets.",
+            "Revolving shelves in the secondary U-corner store rarely used festive serveware, idli steamers, and large casseroles neatly out of sight.",
         },
       ],
     },
@@ -483,38 +580,55 @@ export const kitchenLayouts = {
 
       items: [
         {
-          question: "Are U-shaped kitchens ideal for every home?",
+          question: "How much space is required for a U-shaped modular kitchen?",
           answer:
-            "While highly efficient and organized, this layout is best suited for medium to large kitchens, as it requires ample room to accommodate three distinct work zones comfortably.",
+            "Plan for a minimum width of 8 feet (10–12 feet ideal for two cooks) and roughly 100–120+ sq.ft of floor area. This ensures opposing cabinet doors and deep drawers open comfortably without blocking the central walkway.",
         },
         {
-          question: "What are the advantages of a U-Shaped modular kitchen?",
+          question: "Which Delhi NCR homes are best suited for a U-shaped kitchen?",
           answer:
-            "A U-shaped kitchen provides maximum countertop space, abundant storage, an efficient work triangle, and separate zones for cooking, preparation, and cleaning, making it ideal for frequent cooking and larger families.",
+            "U-shaped kitchens shine in spacious 3BHK/4BHK builder floors, independent houses, and joint-family homes in Noida, Gurugram, South Delhi, and Ghaziabad where heavy daily cooking and generous pantry capacity matter most.",
         },
         {
-          question:
-            "Can a U-Shaped kitchen include a breakfast counter or island?",
+          question: "How should two cooks divide zones in a U-shaped layout?",
           answer:
-            "Yes. If the kitchen has sufficient floor space, one side of the U-shaped layout can be extended into a breakfast counter, or an island can be added while maintaining comfortable circulation space.",
+            "Assign each arm of the U a dedicated role: wet sink/dishwasher cleanup on one wing, primary hob and spice pull-outs on the central wall, and dry prep plus tall pantry/oven towers on the opposite wing so two people never cross paths.",
         },
         {
-          question: "How much space is required for a U-Shaped kitchen?",
+          question: "Which carcass materials last longest in a U-shaped kitchen?",
           answer:
-            "U-shaped kitchens require a minimum width of 8 feet, with 10–12 feet ideal for two cooks and roughly 100–120+ sq.ft of floor area for comfortable movement between all three counters.",
+            "For three-wall kitchens with heavy storage loads, pair BWP IS:710 marine plywood in wet under-sink and dishwasher cabinets with calibrated HDHMR across dry drawers and overhead units for superior screw-holding and moisture protection.",
         },
         {
-          question:
-            "Which materials are recommended for a U-Shaped modular kitchen?",
+          question: "How long does U-shaped kitchen installation take and what is the warranty?",
           answer:
-            "For superior longevity and performance, we recommend HDHMR boards and BWP (Boiling Water Proof) grade plywood. These premium materials are specifically engineered to offer exceptional moisture resistance and structural integrity, making them the gold standard for high-quality modular kitchen cabinetry.",
+            "From approved 3D drawings to completed installation, our team delivers within 3–4 weeks. Every U-shaped kitchen is protected by a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
         },
         {
-          question: "What is the starting cost of a U-Shaped modular kitchen?",
+          question: "Why does the budget vary across U-shaped modular kitchens?",
           answer:
-            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
+            "Because U-shaped kitchens use three walls and two corners, total investment depends on cabinet running feet, dual corner hardware selection, carcass board (HDHMR vs. BWP IS:710), shutter finish, and brand of soft-close channels. Request a free site survey for an itemized estimate.",
         },
       ],
+    },
+    related: {
+      alternatives: [
+        {
+          title: "L-Shaped Kitchen",
+          href: "/l-shaped-kitchen/",
+          cue: "your kitchen is under 100 sq.ft or you want an open side leading to a dining area.",
+        },
+        {
+          title: "Parallel Kitchen",
+          href: "/parallel-kitchen/",
+          cue: "a utility balcony door interrupts the third wall, leaving two facing runs.",
+        },
+      ],
+      interior: {
+        title: "Custom Modular Wardrobes",
+        href: "/wardrobes/",
+        cue: "Carry the same factory-finished laminate, acrylic, or PU palette into your bedrooms.",
+      },
     },
   },
   parallel: {
@@ -526,7 +640,7 @@ export const kitchenLayouts = {
       image: kitchenImages.parallel.hero,
       imageAlt: "Contemporary parallel galley modular kitchen in Delhi NCR",
       buttonText: "Get Free Consultation",
-      buttonLink: "/contact",
+      buttonLink: "/contact/",
     },
     quickFacts: {
       tag: "Quick Overview",
@@ -596,6 +710,40 @@ export const kitchenLayouts = {
         },
       ],
     },
+    specs: {
+      tag: "Technical Specifications",
+      title: "Parallel Dimensions &",
+      italicWord: "Ergonomics",
+      description:
+        "Standard galley clearances designed for rectangular NCR builder flats so opposing counters work smoothly with utility doors.",
+      rows: [
+        {
+          label: "Recommended Width",
+          value: "7.5–8.5 ft total width",
+          note: "Accounts for two opposing 2-foot counters plus a comfortable central corridor.",
+        },
+        {
+          label: "Aisle Clearance",
+          value: "3.5–4.5 ft between counters; 3 ft min",
+          note: "Ensures opposing drawers, dishwasher doors, and utility passages remain accessible.",
+        },
+        {
+          label: "Counter Depth",
+          value: "24 in / 600 mm",
+          note: "Standard depth along both wet cleaning and dry cooking runs.",
+        },
+        {
+          label: "Blind Corners",
+          value: "0 corners — 100% linear cabinetry",
+          note: "Every inch of base cabinet width becomes usable full-extension drawer space.",
+        },
+        {
+          label: "Ideal For",
+          value: "Narrow/rectangular Delhi NCR, Noida & Ghaziabad 2BHK/3BHK builder flats with utility balcony access",
+          note: "Keeps cross-ventilation clear between entry door and balcony window.",
+        },
+      ],
+    },
     storage: {
       tag: "Smart Storage",
 
@@ -604,44 +752,44 @@ export const kitchenLayouts = {
       italicWord: "Solutions",
 
       description:
-        "Every Kohinoor parallel kitchen uses straight-run storage accessories that maximize opposing-wall capacity without dead corners.",
+        "With zero blind corners, parallel kitchens channel every bit of hardware budget into linear tandem drawers, moisture-safe under-sink units, and appliance garages.",
 
       items: [
         {
           title: "Tandem Box Drawers",
           image: kitchenImages.storage.softClose,
           description:
-            "Heavy-duty deep drawers built for heavy cookware, pressure cookers, and daily dinnerware with smooth full extension.",
-        },
-        {
-          title: "Tall Pantry Unit",
-          image: kitchenImages.storage.pantry,
-          description:
-            "A spacious vertical pantry that keeps groceries, jars, and dry ingredients neatly organized.",
-        },
-        {
-          title: "Bottle Pull-Out",
-          image: kitchenImages.storage.bottlePullout,
-          description:
-            "Store oils, spices, sauces, and condiments in a slim pull-out unit for quick access.",
-        },
-        {
-          title: "Cutlery Organizer",
-          image: kitchenImages.storage.cutlery,
-          description:
-            "Custom drawer organizers keep cutlery and kitchen tools neatly arranged.",
-        },
-        {
-          title: "Soft Close Drawers",
-          image: kitchenImages.storage.softClose,
-          description:
-            "Premium soft-close channels ensure silent, smooth, and long-lasting drawer operation.",
+            "Full-width steel-sided deep drawers on the dry cooking run organize pressure cookers, kadhais, and dinner plates without bending into deep shelves.",
         },
         {
           title: "Under-Sink Pull-Out Unit",
           image: kitchenImages.storage.bottlePullout,
           description:
-            "Moisture-safe pull-out organizer designed for detergents, scrubbers, and everyday cleaning essentials beneath the sink.",
+            "Water-resistant pull-out caddies fitted beneath the wet counter keep dishwashing liquids, scrubbers, and garbage liners dry and accessible.",
+        },
+        {
+          title: "Tall Pantry Column",
+          image: kitchenImages.storage.pantry,
+          description:
+            "Positioned near the kitchen entry end of the dry wall to hold packaged groceries, snacks, and tall bottles without crowding the central aisle.",
+        },
+        {
+          title: "Slim Bottle Pull-Out",
+          image: kitchenImages.storage.bottlePullout,
+          description:
+            "Tucked immediately beside the cooktop on the dry run so cooking oils, pickles, and condiment jars sit clear of wet prep splashes.",
+        },
+        {
+          title: "Cutlery & Plate Organizer",
+          image: kitchenImages.storage.cutlery,
+          description:
+            "Divided drawer trays paired across opposing walls let clean tableware unload directly from the sink side to the dry storage bank.",
+        },
+        {
+          title: "Rolling Shutter Appliance Garage",
+          image: kitchenImages.storage.pantry,
+          description:
+            "Tambour counter unit hides mixers, toasters, and air fryers behind a vertical shutter, keeping narrow galley countertops uncluttered.",
         },
       ],
     },
@@ -727,38 +875,55 @@ export const kitchenLayouts = {
 
       items: [
         {
-          question: "Is a parallel kitchen suitable for small homes?",
+          question: "How wide should a parallel (galley) modular kitchen be?",
           answer:
-            "Yes. A parallel kitchen is one of the best layouts for compact and medium-sized homes because it efficiently utilizes narrow spaces while providing generous storage and countertop areas.",
+            "Plan for 7.5–8.5 feet of total kitchen width: two opposing 2-foot (600 mm) counters with 3.5–4.5 feet of aisle clearance between them (3 feet minimum for a single cook).",
         },
         {
-          question: "What are the advantages of a parallel modular kitchen?",
+          question: "Why is a parallel layout popular in Noida, Ghaziabad, and Delhi flats?",
           answer:
-            "It offers an excellent work triangle, dedicated cooking and preparation zones, maximum storage on both sides, and a highly organized workflow for everyday cooking.",
+            "Most 2BHK and 3BHK builder apartments in Noida Extension, Indirapuram, Vaishali, and Delhi have rectangular kitchens ending at a utility balcony door. A parallel layout maximizes cabinetry on both walls while preserving natural light and ventilation.",
         },
         {
-          question: "How much space is required for a parallel kitchen?",
+          question: "How should wet/dry zones and balcony door clearance be planned?",
           answer:
-            "A comfortable parallel kitchen needs 3.5 to 4.5 feet of aisle clearance between the two opposing countertops (minimum 3 feet for a single cook). Including two 2-foot counters, total kitchen width is typically 7.5 to 8.5 feet.",
+            "Keep the sink, RO purifier, and dishwasher along the wet wall, and place the hob, chimney, and tall pantry on the opposing dry wall. Leave at least 18–24 inches clear near the utility balcony door swing so sliding or hinged panels never strike drawer handles.",
         },
         {
-          question:
-            "Can a parallel kitchen include a dining or breakfast counter?",
+          question: "Which boards prevent swelling along the wet wall of a parallel kitchen?",
           answer:
-            "Yes. In larger homes, one end of the parallel layout can be extended into a breakfast counter or connected to the dining area for added functionality.",
+            "Use BWP IS:710 marine plywood for the entire wet sink counter and base cabinets, and HDHMR or BWP plywood for the dry cooking run. Sealed PVC edge-banding prevents moisture creep around sinks and dishwasher vents.",
         },
         {
-          question:
-            "Which materials are recommended for a parallel modular kitchen?",
+          question: "What is the completion time and warranty for a parallel modular kitchen?",
           answer:
-            "HDHMR, Marine Plywood, and BWP-grade plywood paired with premium hardware provide excellent durability, moisture resistance, and long-lasting performance.",
+            "Factory production, delivery, and installation are completed in 3–4 weeks after final 3D sign-off. Every parallel kitchen includes a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
         },
         {
-          question: "What is the starting cost of a parallel modular kitchen?",
+          question: "What affects the budget of a parallel modular kitchen?",
           answer:
-            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
+            "With zero expensive corner fittings needed, your itemized quote focuses on total running feet on both walls, core board (HDHMR vs. BWP IS:710), shutter finish, tandem drawer hardware brand, and add-ons like rolling shutter garages. Book a free measurement for an exact quote.",
         },
       ],
+    },
+    related: {
+      alternatives: [
+        {
+          title: "L-Shaped Kitchen",
+          href: "/l-shaped-kitchen/",
+          cue: "you prefer an open-plan wall linking directly into your living or dining room.",
+        },
+        {
+          title: "Straight Kitchen",
+          href: "/straight-kitchen/",
+          cue: "your room width is under 7 feet and can only fit cabinetry comfortably on one wall.",
+        },
+      ],
+      interior: {
+        title: "Custom Modular Wardrobes",
+        href: "/wardrobes/",
+        cue: "Streamline storage across your 2BHK or 3BHK flat with matching bedroom wardrobes.",
+      },
     },
   },
   island: {
@@ -775,7 +940,7 @@ export const kitchenLayouts = {
 
       buttonText: "Get Free Consultation",
 
-      buttonLink: "/contact",
+      buttonLink: "/contact/",
     },
     quickFacts: {
       tag: "Quick Overview",
@@ -847,6 +1012,40 @@ export const kitchenLayouts = {
         },
       ],
     },
+    specs: {
+      tag: "Technical Specifications",
+      title: "Island Dimensions &",
+      italicWord: "Ergonomics",
+      description:
+        "Critical clearance, seating overhang, and MEP service checks required before adding a freestanding central island.",
+      rows: [
+        {
+          label: "Recommended Area",
+          value: "150+ sq.ft / 12×12 ft+",
+          note: "Minimum footprint to comfortably support perimeter runs plus a usable island block.",
+        },
+        {
+          label: "Island Clearance",
+          value: "3–4 ft / 36–48 in on all sides",
+          note: "Allows smooth walk-around circulation and full oven/dishwasher door clearance.",
+        },
+        {
+          label: "Seating Overhang",
+          value: "12–15 in knee space for bar stools",
+          note: "Creates comfortable breakfast or entertaining seating without bumping knees.",
+        },
+        {
+          label: "Services Check",
+          value: "Island chimney/downdraft ducting + concealed floor plumbing/electrical",
+          note: "Route drain pipes, water supply, and power conduits under floor tiling before cabinetry.",
+        },
+        {
+          label: "Ideal For",
+          value: "Open-plan villas & luxury apartments in South Delhi, Gurugram & Noida",
+          note: "Transforms the kitchen into a social centerpiece overlooking dining and living areas.",
+        },
+      ],
+    },
     benefits: {
       tag: "Benefits",
 
@@ -895,44 +1094,44 @@ export const kitchenLayouts = {
       italicWord: "Solutions",
 
       description:
-        "Every Kohinoor kitchen is equipped with premium storage accessories that maximize space, improve organization, and enhance everyday convenience.",
+        "Freestanding islands shine when paired with wide-access deep drawers, integrated power points, and showcase crockery cabinetry along the back wall.",
 
       items: [
         {
-          title: "Magic Corner",
-          image: kitchenImages.storage.magicCorner,
+          title: "Island Deep Drawers",
+          image: kitchenImages.storage.softClose,
           description:
-            "Transform blind corner cabinets into fully accessible storage with smooth pull-out shelves.",
+            "Double-sided full-extension drawers built directly into the central island hold mixing bowls, serving platters, and everyday table linens within reach of guests.",
+        },
+        {
+          title: "Concealed Pop-Up Electrical Sockets",
+          image: kitchenImages.storage.cutlery,
+          description:
+            "Flush countertop power towers rise only when needed for blenders, espresso machines, or laptop charging, keeping the stone waterfall island seamless.",
         },
         {
           title: "Tall Pantry Unit",
           image: kitchenImages.storage.pantry,
           description:
-            "A spacious vertical pantry that keeps groceries, jars, and dry ingredients neatly organized.",
+            "Built-in larder cabinets recessed along the perimeter wall pair seamlessly with built-in ovens and refrigerators to keep the open island visually light.",
         },
         {
           title: "Bottle Pull-Out",
           image: kitchenImages.storage.bottlePullout,
           description:
-            "Store oils, spices, sauces, and condiments in a slim pull-out unit for quick access.",
+            "Integrated beside a wet or cooking island module to neatly organize olive oils, marinades, and entertaining bar syrups below countertop sightlines.",
         },
         {
           title: "Cutlery Organizer",
           image: kitchenImages.storage.cutlery,
           description:
-            "Custom drawer organizers keep cutlery and kitchen tools neatly arranged.",
+            "Custom-fitted walnut or acrylic dividers positioned facing the dining side streamline table setting with flatware, napkins, and serving tongs.",
         },
         {
-          title: "Soft Close Drawers",
-          image: kitchenImages.storage.softClose,
+          title: "Crockery & Display Cabinetry",
+          image: kitchenImages.island.gallery2,
           description:
-            "Premium soft-close channels ensure silent, smooth, and long-lasting drawer operation.",
-        },
-        {
-          title: "Carousel Corner Unit",
-          image: kitchenImages.storage.carousel,
-          description:
-            "Rotating shelves provide effortless access to cookware stored deep inside corner cabinets.",
+            "Tinted-glass backlit wall units behind the island showcase fine porcelain, wine glassware, and artisanal ceramics visible from the living room.",
         },
       ],
     },
@@ -975,36 +1174,55 @@ export const kitchenLayouts = {
 
       items: [
         {
-          question: "How much space is required for an island kitchen?",
+          question: "How much floor space does an island modular kitchen need?",
           answer:
-            "An island kitchen requires 3 to 4 feet (36–48 inches) of clearance on all sides of the island for comfortable circulation and appliance access. This layout works best in kitchens of roughly 150+ sq.ft (12×12 ft or larger) or open-plan living spaces.",
+            "Allow 3 to 4 feet (36–48 inches) of clearance on all sides of the central island. In practice, island layouts work comfortably in kitchens of roughly 150+ sq.ft (12×12 ft or larger) or open-plan living-dining spaces.",
         },
         {
-          question: "Can an island include a sink or cooktop?",
+          question: "Which Delhi NCR properties fit an island kitchen best?",
           answer:
-            "Yes. Depending on the design, the island can accommodate a sink, cooktop, breakfast counter, or additional storage, making it a highly versatile workspace.",
+            "Island kitchens are ideal for open-plan villas, penthouses, farmhouses, and luxury apartments in South Delhi, Gurugram, and Noida where the kitchen flows naturally into entertaining and dining zones.",
         },
         {
-          question: "Is an island kitchen suitable for apartments?",
+          question: "What plumbing, chimney ducting, and seating overhang checks apply to an island?",
           answer:
-            "It depends on the available floor space. Larger apartments with open-plan layouts can comfortably accommodate an island kitchen, while compact apartments may benefit from alternative layouts.",
+            "If placing a hob on the island, plan ceiling-mounted island chimney or downdraft extraction ducting through the false ceiling or floor before tiling. For an island sink, route concealed water and drain lines under the flooring. For casual stool seating, extend the stone countertop by 12–15 inches for comfortable knee clearance.",
         },
         {
-          question: "What are the advantages of an island kitchen?",
+          question: "Which carcass boards and finishes suit luxury island cabinetry?",
           answer:
-            "Island kitchens offer additional workspace, enhanced storage, flexible seating, and a social cooking environment, making them ideal for modern lifestyles and entertaining guests.",
+            "We recommend BWP IS:710 marine plywood for island sink modules and HDHMR for dry fluted or routed island fronts, finished in seamless PU paint, high-gloss acrylic, or anti-fingerprint matte laminate.",
         },
         {
-          question: "Which materials are recommended for an island kitchen?",
+          question: "What is the delivery timeline and warranty for an island kitchen?",
           answer:
-            "For lasting durability and reliable performance, we recommend HDHMR boards and BWP-grade plywood. Their excellent moisture resistance and structural strength make them ideal for premium modular kitchen cabinetry.",
+            "Factory manufacturing, delivery, and precision on-site installation take 3–4 weeks from final design sign-off (coordinated after civil flooring/MEP lines are ready). Projects include a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
         },
         {
-          question: "What is the starting cost of an island modular kitchen?",
+          question: "What determines the investment for an island modular kitchen?",
           answer:
-            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
+            "Budget depends on perimeter plus island running feet, stone overhang/waterfall detailing, core board grade (HDHMR vs. BWP IS:710), shutter finish (PU/acrylic/fluted), German hardware tier, and integrated electrical/display modules. Schedule a site visit for an itemized quotation.",
         },
       ],
+    },
+    related: {
+      alternatives: [
+        {
+          title: "U-Shaped Kitchen",
+          href: "/u-shaped-kitchen/",
+          cue: "you want maximum three-wall storage inside a dedicated room under 150 sq.ft.",
+        },
+        {
+          title: "L-Shaped Kitchen",
+          href: "/l-shaped-kitchen/",
+          cue: "you want an open-plan feel without running concealed floor plumbing or ceiling ducting.",
+        },
+      ],
+      interior: {
+        title: "Custom Dining Furniture",
+        href: "/dining-furniture/",
+        cue: "Coordinate island stools and finishes with a bespoke dining table overlooking your kitchen.",
+      },
     },
   },
   straight: {
@@ -1021,7 +1239,7 @@ export const kitchenLayouts = {
 
       buttonText: "Get Free Consultation",
 
-      buttonLink: "/contact",
+      buttonLink: "/contact/",
     },
     quickFacts: {
       tag: "Quick Overview",
@@ -1093,6 +1311,40 @@ export const kitchenLayouts = {
         },
       ],
     },
+    specs: {
+      tag: "Technical Specifications",
+      title: "Straight Dimensions &",
+      italicWord: "Ergonomics",
+      description:
+        "Linear planning rules that pack maximum prep space and vertical storage onto a single continuous apartment wall.",
+      rows: [
+        {
+          label: "Recommended Wall Length",
+          value: "8–10+ ft continuous wall",
+          note: "Minimum comfortable stretch to fit refrigerator, sink, prep counter, and hob in line.",
+        },
+        {
+          label: "Work Sequence",
+          value: "Refrigerator → Sink/Prep → Hob",
+          note: "Linear flow mirrors grocery unloading, washing, chopping, and cooking steps.",
+        },
+        {
+          label: "Counter Depth",
+          value: "24 in / 600 mm",
+          note: "Standard depth keeps the walkway beside the single wall open and uncluttered.",
+        },
+        {
+          label: "Blind Corners",
+          value: "0 corners — vertical loft optimization",
+          note: "Invest saved corner budgets into full-height lofts and slim pull-outs instead.",
+        },
+        {
+          label: "Ideal For",
+          value: "Compact 1BHK apartments, studio flats & open-plan living",
+          note: "Clean single-elevation façade blends seamlessly into compact urban living rooms.",
+        },
+      ],
+    },
     storage: {
       tag: "Smart Storage",
 
@@ -1101,44 +1353,44 @@ export const kitchenLayouts = {
       italicWord: "Solutions",
 
       description:
-        "Every Kohinoor straight kitchen prioritizes vertical and linear storage solutions built for single-wall efficiency without corner units.",
+        "Straight kitchens skip corner hardware entirely and reclaim cubic volume vertically with lofts, mid-way rails, and slim single-wall pull-outs.",
 
       items: [
         {
           title: "Ceiling-Height Loft Cabinets",
           image: kitchenImages.storage.pantry,
           description:
-            "Maximize single-wall height with deep overhead lofts for occasional cookware, festive serveware, and bulk supplies.",
-        },
-        {
-          title: "Tall Pantry Unit",
-          image: kitchenImages.storage.pantry,
-          description:
-            "A spacious vertical pantry that keeps groceries, jars, and dry ingredients neatly organized.",
-        },
-        {
-          title: "Bottle Pull-Out",
-          image: kitchenImages.storage.bottlePullout,
-          description:
-            "Store oils, spices, sauces, and condiments in a slim pull-out unit for quick access.",
-        },
-        {
-          title: "Cutlery Organizer",
-          image: kitchenImages.storage.cutlery,
-          description:
-            "Custom drawer organizers keep cutlery and kitchen tools neatly arranged.",
-        },
-        {
-          title: "Soft Close Drawers",
-          image: kitchenImages.storage.softClose,
-          description:
-            "Premium soft-close channels ensure silent, smooth, and long-lasting drawer operation.",
+            "Double-stack overhead cabinets right up to the ceiling slab to stow suitcases, bulk grains, and occasional cookware out of daily sight.",
         },
         {
           title: "Mid-Way Hanging Organizer & Wicker Baskets",
           image: kitchenImages.storage.cutlery,
           description:
-            "Keep daily ladles, spice racks, and tools on an accessible wall rail paired with breathable wicker baskets for vegetables and dry storage.",
+            "Stainless mid-way backsplash rails free the narrow counter from ladle holders, paired with breathable wicker baskets below for onions and potatoes.",
+        },
+        {
+          title: "Narrow Tall Pantry",
+          image: kitchenImages.storage.pantry,
+          description:
+            "Slim 12- to 18-inch pull-out column tucked beside the refrigerator turns a tight end gap into high-capacity dry grocery shelving.",
+        },
+        {
+          title: "Compact Bottle Pull-Out",
+          image: kitchenImages.storage.bottlePullout,
+          description:
+            "Space-saving wire rack wedged next to the two- or three-burner hob keeps daily cooking oils and spice jars off the limited prep slab.",
+        },
+        {
+          title: "Single-Wall Cutlery Drawer",
+          image: kitchenImages.storage.cutlery,
+          description:
+            "Multi-compartment insert stacked neatly inside the central prep bay puts knives, spoons, and plates between the sink and stove.",
+        },
+        {
+          title: "Under-Sink Pull-Out & Waste Bin",
+          image: kitchenImages.storage.softClose,
+          description:
+            "Compact dual-bin door-mounted rack and detergent caddy inside the sink cabinet keeps studio floors free of standalone trash cans.",
         },
       ],
     },
@@ -1224,37 +1476,55 @@ export const kitchenLayouts = {
 
       items: [
         {
-          question: "Is a straight kitchen suitable for small homes?",
+          question: "What wall length is needed for a straight modular kitchen?",
           answer:
-            "Yes. A straight kitchen is specifically designed for compact homes, apartments, and studio spaces, offering an efficient layout without occupying excessive floor area.",
+            "Aim for at least 8–10+ feet of continuous wall length with 24-inch (600 mm) counter depth. Arrange appliances in a clear linear sequence — Refrigerator → Sink/Prep → Hob — with at least 18–24 inches of worktop space between sink and stove.",
         },
         {
-          question: "Can a straight kitchen provide sufficient storage?",
+          question: "Which Delhi NCR homes fit a straight single-wall kitchen best?",
           answer:
-            "Absolutely. Tall pantry units, wall cabinets, and smart storage accessories help maximize vertical storage while keeping the kitchen organized.",
+            "Straight layouts are ideal for 1BHK apartments, studio flats, compact builder units, office pantries, and open-plan living walls across Delhi, Noida, Ghaziabad, Gurugram, and Faridabad where floor space is tight.",
         },
         {
-          question: "What are the advantages of a straight modular kitchen?",
+          question: "How can I maximize storage on a single kitchen wall?",
           answer:
-            "Straight kitchens are space-efficient, cost-effective, easy to maintain, and blend seamlessly into modern open-plan living spaces.",
+            "Build vertically up to the ceiling with loft cabinets, add a slim mid-way hanging rail along the backsplash for daily spices and ladles, use deep drawer baskets below the hob, and fit breathable wicker baskets for vegetables.",
         },
         {
-          question:
-            "Which materials are recommended for a straight modular kitchen?",
+          question: "Which carcass boards and finishes suit a straight kitchen?",
           answer:
-            "HDHMR, Marine Plywood, and BWP-grade plywood combined with premium hardware ensure long-lasting durability and moisture resistance.",
+            "Use BWP IS:710 marine plywood under the wet sink zone and HDHMR for dry base drawers, wall cabinets, and lofts. Light matte laminates or reflective acrylic shutters help compact straight kitchens feel brighter and wider.",
         },
         {
-          question: "Can a straight kitchen include premium accessories?",
+          question: "What is the delivery timeline and warranty for a straight kitchen?",
           answer:
-            "Yes. Features like bottle pull-outs, cutlery organizers, soft-close drawers, tall pantry units, and pull-out baskets can all be incorporated depending on the available space.",
+            "Kohinoor Modular Kitchen delivers factory manufacturing, transport, and installation within 3–4 weeks of final design approval. Every kitchen carries a 1-Year Service Warranty & 7-Year Hardware Warranty, subject to brand and project terms.",
         },
         {
-          question: "What is the starting cost of a straight modular kitchen?",
+          question: "What factors drive the cost of a straight modular kitchen?",
           answer:
-            "The cost depends on five key factors: layout and running feet, carcass board (HDHMR vs. BWP marine plywood), shutter finish (laminate, acrylic, or PU), branded hardware (Hafele, Hettich, or Blum), and internal storage accessories. Schedule a free site measurement for an itemized quotation.",
+            "With just one wall and zero corner mechanisms, cost is guided primarily by wall running feet, whether ceiling-height lofts are added, carcass board grade (HDHMR vs. BWP IS:710), shutter finish, and drawer hardware brand. Schedule a free site measurement for an itemized quotation.",
         },
       ],
+    },
+    related: {
+      alternatives: [
+        {
+          title: "Parallel Kitchen",
+          href: "/parallel-kitchen/",
+          cue: "you have 7.5–8.5 ft width and an opposing wall available to double storage capacity.",
+        },
+        {
+          title: "L-Shaped Kitchen",
+          href: "/l-shaped-kitchen/",
+          cue: "an adjoining wall opens up to give a dedicated corner and prep return.",
+        },
+      ],
+      interior: {
+        title: "Custom Modular Wardrobes",
+        href: "/wardrobes/",
+        cue: "Extend vertical floor-to-ceiling storage across compact bedrooms in the same finish.",
+      },
     },
   },
   };

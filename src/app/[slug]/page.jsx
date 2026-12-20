@@ -5,10 +5,12 @@ import { SITE } from "@/constants/siteConfig";
 import LayoutHero from "@/components/page-layout/LayoutHero";
 import QuickFacts from "@/components/page-layout/QuickFacts";
 import KitchenBlueprint from "@/components/page-layout/KitchenBlueprint";
+import TechnicalSpecs from "@/components/page-layout/TechnicalSpecs";
 import FeatureGrid from "@/components/page-layout/FeatureGrid";
 import StorageSolutions from "@/components/page-layout/StorageSolutions";
 import GallerySection from "@/components/page-layout/GallerySection";
 import FAQSection from "@/components/page-layout/FAQSection";
+import RelatedLayouts from "@/components/page-layout/RelatedLayouts";
 import CTA from "@/components/home/CTASection";
 
 const slugMap = {
@@ -93,7 +95,7 @@ export default async function KitchenLayoutPage({ params }) {
         notFound();
     }
 
-    const { hero, quickFacts, blueprint, benefits, storage, gallery, faq } =
+    const { hero, quickFacts, blueprint, specs, benefits, storage, gallery, faq, related } =
         kitchenLayouts[key];
 
     return (
@@ -101,10 +103,12 @@ export default async function KitchenLayoutPage({ params }) {
             <LayoutHero {...hero} />
             <QuickFacts {...quickFacts} />
             <KitchenBlueprint {...blueprint} />
+            <TechnicalSpecs {...specs} />
             <FeatureGrid {...benefits} />
             <StorageSolutions {...storage} />
             <GallerySection {...gallery} />
             <FAQSection {...faq} />
+            <RelatedLayouts {...related} />
             <CTA />
         </>
     );
