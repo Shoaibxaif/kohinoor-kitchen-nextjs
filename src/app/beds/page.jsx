@@ -2,6 +2,8 @@ import { bedData } from "@/data/bed";
 
 import LayoutHero from "@/components/page-layout/LayoutHero";
 import AboutSection from "@/components/page-layout/AboutSection";
+import SpecTablesSection from "@/components/page-layout/SpecTablesSection";
+import CompleteInteriors from "@/components/page-layout/CompleteInteriors";
 import GallerySection from "@/components/page-layout/GallerySection";
 import FAQSection from "@/components/page-layout/FAQSection";
 
@@ -55,31 +57,40 @@ export const metadata = {
 };
 
 export default function BedPage() {
-    const { hero, gallery } = bedData;
+    const { hero, gallery, tables, relatedLinks } = bedData;
 
     return (
         <>
             <LayoutHero {...hero} />
 
             <AboutSection
-                tag="Premium Beds"
-                title="Designed For"
-                italicWord="Better Living"
-                description="Our premium beds are thoughtfully designed to combine exceptional comfort, elegant aesthetics, and practical storage solutions. From minimalist platform beds to hydraulic storage beds, every design is customized to suit your bedroom style and everyday lifestyle."
+                tag="Engineered Storage Beds"
+                title="Built For"
+                italicWord="Quiet Strength"
+                description="Every custom bed combines heavy-duty 18mm/19mm BWP or calibrated commercial plywood and HDHMR box framing with anti-termite/borer treatment, twin 100–150 kg hydraulic gas-lift pistons, solid wood accents, and tailored cushioned headboards designed around your mattress and room clearances."
                 image={bedImage}
-                imageAlt="Premium Wooden Bed"
+                imageAlt="Custom hydraulic storage bed frame and upholstered headboard in Delhi NCR"
                 points={[
-                    "Hydraulic Storage Beds",
-                    "King & Queen Size Designs",
-                    "Premium Wooden Finishes",
-                    "Custom Headboard Designs",
-                    "Durable Engineered Construction",
-                    "Professional Installation",
+                    "18mm/19mm BWP/Commercial Plywood & HDHMR Box Structure",
+                    "Heavy-Duty 100–150 kg Hydraulic Gas-Lift Pistons",
+                    "Anti-Termite & Anti-Borer Board Treatment",
+                    "Custom Velvet, Suede, Bouclé & Leatherette Headboards",
+                    "Solid Wood Accents & Soft-Close Drawer Options",
+                    "3–4 Week Delivery & Assembly Across Delhi NCR",
                 ]}
+            />
+
+            <SpecTablesSection
+                tag="Bed Sizing Guide"
+                title="Indian Standard Sizes &"
+                italicWord="Storage Options"
+                description="Match mattress dimensions and under-bed access mechanisms to your bedroom floor plan before finalizing headboard height and finishes."
+                tables={tables}
             />
 
             <GallerySection {...gallery} />
             <FAQSection title="Bed Design" italicWord="FAQs" items={furnitureFaqs.beds} />
+            <CompleteInteriors links={relatedLinks} />
 
             <CTA
                 tag="Custom Bedroom Furniture"

@@ -2,6 +2,8 @@ import { tvPanelData } from "@/data/tvPanel";
 
 import LayoutHero from "@/components/page-layout/LayoutHero";
 import AboutSection from "@/components/page-layout/AboutSection";
+import SpecTablesSection from "@/components/page-layout/SpecTablesSection";
+import CompleteInteriors from "@/components/page-layout/CompleteInteriors";
 import GallerySection from "@/components/page-layout/GallerySection";
 import FAQSection from "@/components/page-layout/FAQSection";
 
@@ -55,31 +57,40 @@ export const metadata = {
 };
 
 export default function TVPanelPage() {
-    const { hero, gallery } = tvPanelData;
+    const { hero, gallery, tables, relatedLinks } = tvPanelData;
 
     return (
         <>
             <LayoutHero {...hero} />
 
             <AboutSection
-                tag="Premium TV Panels"
-                title="Designed For"
-                italicWord="Modern Entertainment"
-                description="Elevate your living room with custom-designed TV panels that combine elegant aesthetics, practical storage, and premium craftsmanship. Every TV unit is tailored to complement your interior while keeping your entertainment space clean and organized."
+                tag="Custom Entertainment Walls"
+                title="Architectural Finishes &"
+                italicWord="Clean Wiring"
+                description="Designed around your exact screen size, soundbar, and sofa distance, our custom TV walls combine WPC louvers, UV marble-look sheets, natural veneer with PU polish, matte laminate, or acrylic — finished with warm backlit LED profiles, reinforced wall mounting, concealed wire channels with service access, floating base console drawers, and side display niches."
                 image={tvPanelImage}
-                imageAlt="Luxury TV Panel"
+                imageAlt="Custom modern floating TV wall unit with WPC louvers and warm LED lighting"
                 points={[
-                    "Modern Floating TV Units",
-                    "Wall-Mounted Entertainment Panels",
-                    "Integrated Storage Cabinets",
-                    "Premium Laminates & Wooden Finishes",
-                    "Concealed Cable Management",
-                    "Expert Installation",
+                    "WPC Louvers, Fluted Panels & UV Marble-Look Sheets",
+                    "Natural Veneer + PU Polish, Matte Laminate & Acrylic",
+                    "Warm Backlit LED Profile Lighting Channels",
+                    "Concealed Wire & Set-Top-Box Routing With Service Access",
+                    "Floating Base Console Drawers & Side Display Niches",
+                    "Reinforced Wall-Load Backing for 65\" & 75\" TVs",
                 ]}
+            />
+
+            <SpecTablesSection
+                tag="TV Wall Planning Guide"
+                title="Screen Size vs."
+                italicWord="Panel Width & Viewing"
+                description="Use these standard viewing distances and ~42-inch eye-level center heights to balance your TV screen with surrounding louvers and console drawers."
+                tables={tables}
             />
 
             <GallerySection {...gallery} />
             <FAQSection title="TV Panel" italicWord="FAQs" items={furnitureFaqs.tvPanels} />
+            <CompleteInteriors links={relatedLinks} />
 
             <CTA
                 tag="Custom TV Units"

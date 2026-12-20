@@ -3,6 +3,8 @@ import { wardrobeData } from "@/data/wardrobe";
 import LayoutHero from "@/components/page-layout/LayoutHero";
 import GallerySection from "@/components/page-layout/GallerySection";
 import AboutSection from "@/components/page-layout/AboutSection";
+import SpecTablesSection from "@/components/page-layout/SpecTablesSection";
+import CompleteInteriors from "@/components/page-layout/CompleteInteriors";
 import FAQSection from "@/components/page-layout/FAQSection";
 import wardrobeImage from "@/assets/images/wardrobe/hero.jpg";
 
@@ -54,30 +56,40 @@ export const metadata = {
 };
 
 export default function WardrobePage() {
-    const { hero, gallery } = wardrobeData;
+    const { hero, gallery, tables, relatedLinks } = wardrobeData;
 
     return (
         <>
             <LayoutHero {...hero} />
 
             <AboutSection
-                tag="Premium Wardrobes"
-                title="Designed For"
-                italicWord="Modern Living"
-                description="Our modular wardrobes are thoughtfully crafted to maximize storage while complementing your bedroom interiors. Every wardrobe is customized to match your lifestyle, room dimensions, and preferred finishes."
+                tag="Ghaziabad Showroom & Delhi NCR Projects"
+                title="Engineered For"
+                italicWord="Modern Bedrooms"
+                description="Built at our factory and showcased at our Ghaziabad showroom (G-396, Shaheed Nagar), our custom wardrobes serve homes across Delhi, Noida, Gurugram, Ghaziabad, and Faridabad. Every unit pairs 18mm HDHMR or BWP IS:710 plywood carcasses with calibrated edge-banding, branded sliding tracks, and bespoke internal organization."
                 image={wardrobeImage}
-                imageAlt="Luxury Modular Wardrobe"
+                imageAlt="Custom modular wardrobe interior organizers in Ghaziabad and Delhi NCR"
                 points={[
-                    "Sliding & Hinged Wardrobes",
-                    "Customized Internal Storage",
-                    "Premium Laminates & Acrylic Finishes",
-                    "Soft-Close Hardware",
-                    "Expert Installation",
+                    "18mm HDHMR & BWP IS:710 Plywood Carcass",
+                    "Fluted, Lacquered Glass, Mirror, Acrylic, Matte Laminate & PU Shutters",
+                    "Hettich & Hafele Sliding Tracks & Soft-Close Hinges",
+                    "Trouser Pull-Outs, Jewellery Trays & Hydraulic Pull-Down Hangers",
+                    "Integrated Motion-Sensor LED Strips & Loft Storage",
+                    "3–4 Week Delivery Across Delhi NCR",
                 ]}
+            />
+
+            <SpecTablesSection
+                tag="Wardrobe Planning Guide"
+                title="Types, Clearances &"
+                italicWord="Hardware Specs"
+                description="Compare wardrobe door clearances, standard 24-inch hanging depth, core boards, and internal accessories before your showroom measurement visit."
+                tables={tables}
             />
 
             <GallerySection {...gallery} />
             <FAQSection title="Wardrobe" italicWord="FAQs" items={furnitureFaqs.wardrobes} />
+            <CompleteInteriors links={relatedLinks} />
 
             <CTA
                 tag="Custom Wardrobes"

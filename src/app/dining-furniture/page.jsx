@@ -2,6 +2,8 @@ import { diningFurnitureData } from "@/data/diningFurniture";
 
 import LayoutHero from "@/components/page-layout/LayoutHero";
 import AboutSection from "@/components/page-layout/AboutSection";
+import SpecTablesSection from "@/components/page-layout/SpecTablesSection";
+import CompleteInteriors from "@/components/page-layout/CompleteInteriors";
 import GallerySection from "@/components/page-layout/GallerySection";
 import FAQSection from "@/components/page-layout/FAQSection";
 
@@ -55,31 +57,40 @@ export const metadata = {
 };
 
 export default function DiningFurniturePage() {
-    const { hero, gallery } = diningFurnitureData;
+    const { hero, gallery, tables, relatedLinks } = diningFurnitureData;
 
     return (
         <>
             <LayoutHero {...hero} />
 
             <AboutSection
-                tag="Premium Dining Furniture"
-                title="Designed For"
-                italicWord="Memorable Gatherings"
-                description="Create an inviting dining space with beautifully crafted dining tables and chairs designed for everyday meals and special occasions. Our dining furniture combines timeless aesthetics, premium materials, and lasting durability to complement modern interiors."
+                tag="Custom Dining Tables & Chairs"
+                title="Crafted For"
+                italicWord="Open-Plan Homes"
+                description="We build made-to-order 4, 6, and 8-seater dining sets tailored to your room clearance and kitchen finishes. Pair Italian marble or onyx, low-maintenance quartz/sintered stone, or solid Teak and Sheesham tabletops with PVD-coated stainless steel or sculpted solid wood bases and ergonomic upholstered dining chairs."
                 image={diningImage}
-                imageAlt="Luxury Dining Furniture"
+                imageAlt="Custom 6-seater marble top dining table and upholstered chair set in Delhi NCR"
                 points={[
-                    "4, 6 & 8 Seater Dining Sets",
-                    "Solid Wood Dining Tables",
-                    "Premium Upholstered Chairs",
-                    "Custom Finishes & Colors",
-                    "Modern & Contemporary Designs",
-                    "Professional Delivery & Installation",
+                    "Made-to-Order 4, 6 & 8-Seater Dining Sets",
+                    "Italian Marble / Onyx, Quartz / Sintered Stone & Solid Wood Tops",
+                    "Solid Teak / Sheesham Craftsmanship & PVD Stainless Steel Bases",
+                    "Ergonomic Upholstered Chairs Coordinated With Kitchens",
+                    "Engineered Around 30–36 in Chair Pull-Out Clearance",
+                    "3–4 Week Delivery & Assembly Across Delhi NCR",
                 ]}
+            />
+
+            <SpecTablesSection
+                tag="Dining Planning Guide"
+                title="Dimensions, Clearances &"
+                italicWord="Material Specs"
+                description="Verify room proportions, pull-out spacing, and tabletop porosity before finalizing your dining table slab and chair upholstery."
+                tables={tables}
             />
 
             <GallerySection {...gallery} />
             <FAQSection title="Dining Furniture" italicWord="FAQs" items={furnitureFaqs.dining} />
+            <CompleteInteriors links={relatedLinks} />
 
             <CTA
                 tag="Custom Dining Sets"
