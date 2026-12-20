@@ -22,7 +22,10 @@ const playfairDisplay = Playfair_Display({
 export const metadata = {
   metadataBase: new URL(SITE.url),
   verification: {
-    google: "Lv1BzMN_Ktu7DSy-TPTVT3z-L2y_Djk-wa5sR90j66w",
+    google: [
+      "Lv1BzMN_Ktu7DSy-TPTVT3z-L2y_Djk-wa5sR90j66w",
+      "HV6dZ1J6HwZo9E0tyK1J3pvxgGZpccy6VfYjamUIgkc",
+    ],
   },
   title: {
     default: `${SITE.name} | Luxury Modular Kitchens & Furniture`,
@@ -82,6 +85,10 @@ export default function RootLayout({ children }) {
         <meta name="theme-color" content="#f7f5f0" />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-3DFZ1K222N"
+          strategy="afterInteractive"
+        />
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-MLB2MZHH"
           strategy="afterInteractive"
         />
         <Script id="google-analytics" strategy="afterInteractive">
